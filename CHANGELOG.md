@@ -4,10 +4,12 @@ All notable changes to this project. Every stanza states both versions:
 the **package** version and the **rulings spec** version (a spec MAJOR means a
 recorded meaning changed).
 
-## [0.2.1] - 2026-08-03
+## [0.2.1] - 2026-08-22
 
 Package 0.2.1 · rulings spec 1.0.0 (unchanged) · schema report/v2. No code
-changes; the installed package behaves identically to 0.2.0.
+changes; the installed package behaves identically to 0.2.0. (Corrected
+2026-08-22: this stanza used to be dated 2026-08-03, the day the version was
+bumped; the tag was cut on 2026-08-22.)
 
 - **When-Agents-Disagree study** (`validation/when_agents_disagree/`): the
   pre-registered reproduction protocol for arXiv 2602.11619 (blocked on its
