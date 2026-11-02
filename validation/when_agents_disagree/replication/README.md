@@ -1,8 +1,9 @@
 # Conceptual replication: the close-models regime, first-party data
 
 The parent pre-registration ([../README.md](../README.md)) targets the
-unreleased artifact of arXiv 2602.11619. This directory is its fallback
-limb, chosen when the data remained unreleased: a **conceptual replication**
+unreleased artifact of arXiv 2602.11619. This directory is a fallback,
+chosen when the data remained unreleased and not itself registered: a
+**conceptual replication**
 of the paper's design on models we can run ourselves. It replicates the
 regime (close models, repeated identical runs, agentic multi-hop QA), not
 the paper's models or scaffold, and it never claims to reproduce their
@@ -11,9 +12,13 @@ phenomenon appear, and how does limen rule on it.
 
 ## Design, fixed before any run was collected
 
-Everything in this section was committed before the first API call of the
-main phase; the pilot exists only to measure cost and execute the
-pre-registered model pick.
+Everything in this section was written before the first API call of the
+pilot and committed together with the results; the four expectations it is
+scored against were committed in advance, in the parent pre-registration.
+The pilot exists only to measure cost and execute the model pick fixed
+here. (Corrected 2026-11-02: this paragraph used to say the design was
+committed before the first API call; it was written before, and committed
+after.)
 
 - **Substrate**: HotpotQA dev, distractor setting (public, CC BY-SA 4.0),
   the item's own provided paragraphs as the whole corpus (7,345 of 7,405

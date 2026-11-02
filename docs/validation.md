@@ -91,16 +91,27 @@ Further readings from the corpus, all with their scope caveats machine-embedded:
 ### Kill tests for the 0.2.0 audit sections
 
 Release 0.2.0 added the gap-survival audit and the variance-component
-section. Before shipping, three pre-specified kill tests ran against this
-corpus; the numbers below come from the committed goldens
-(`calibration/spaghetti/rulings/cal1/`, rulings spec 1.0.0), which CI
-regenerates byte-for-byte.
+section. Three kill tests for this corpus, each with a threshold stated in
+advance, were committed to the project's planning documents on 2026-07-26,
+four days before the release; they entered this repository together with
+their results in the 0.2.0 release commit. The numbers below come from the
+committed goldens (`calibration/spaghetti/rulings/cal1/`, rulings spec
+1.0.0), which CI regenerates byte-for-byte. Two tests survived and one
+fired.
 
-**KT1 — the partition must not degenerate, and the ladder must survive it.**
-On a well-separated temperature-0 ladder the stable-for-both partition could
-have collapsed to "everything" (making the audit vacuous) or the exclusions
-could have erased the gaps (making it destructive). Neither happened. The
-partition keeps 1,299–1,457 of 1,500 items per pair (1,742–1,790 of 1,846 on
+(Corrected 2026-11-02: this section used to call the three tests
+"pre-specified" without their committed thresholds, described KT2 as
+"rulings must hold up under strata and leave-one-language-out" and KT3 as
+"the saturation rollup must report association without inventing
+mechanism", and presented both as passing. The committed tests are a
+migration prediction (KT2, survived) and a directional saturation
+prediction (KT3, fired); the headings and verdicts below now follow them.
+Every number is unchanged.)
+
+**KT1 — the partition must not degenerate.** Committed threshold: the test
+fires if at least 99% of items have zero instability. It survived, as the
+mixed-cell rates already suggested: more than 1% of (model, item) cells are
+unstable on every table. The partition keeps 1,299–1,457 of 1,500 items per pair (1,742–1,790 of 1,846 on
 comprehend-test), and all 18 pair orderings rule SURVIVES. The decisive-item
 margin (how many stable items, removed adversarially largest-first, it takes
 to change the ruling) runs from 18 (Llama-3.3-70B vs Mistral-Small on
@@ -110,12 +121,15 @@ zero SIGN-INVERTS rulings in 1,000 replicates on every one of the 18 pairs.
 The per-system retry-free-coverage comparison (arXiv 2606.00920) agrees with
 every u_i ruling here while the two criteria disagree item-wise on 51–897
 stable-but-always-wrong items per pair (Jaccard overlap of the exclusion
-sets 0.06–0.69): on this corpus the differentiation block shows the two
-lenses reach the same verdicts for different reasons, which is exactly what
-it exists to make visible.
+sets 0.06–0.69): on this corpus the two criteria reach the same verdicts
+for different reasons.
 
-**KT2 — rulings must hold up under strata and leave-one-language-out.**
-With per-language stratification (floor 30), 89 of the 90 language-stratum
+**KT2 — gaps migrate onto unstable items.** Committed threshold: the
+prediction is refuted if every pairwise ordering keeps its sign and shrinks
+by less than its own replicate noise band when unstable items are removed.
+It survived: every ordering keeps its sign, but every gap shrinks by more
+than its band (0.22–1.60 points against bands of 0.15–0.43). With
+per-language stratification (floor 30), 89 of the 90 language-stratum
 rulings are issued; on comprehend-dev all 30 rule SURVIVES, and the noise
 concentrates where the gaps are thinnest: refactor-dev javascript rules
 FALLS-INTO-NOISE for 3 of 6 pairs and python for 2 (plus one stratum-level
@@ -128,15 +142,19 @@ Llama-3.3-70B on refactor-dev — the pair with the largest unstable gap share
 run: with 3 profiles the subsets are two-thirds removals, which this corpus
 cannot support as a stability probe.
 
-**KT3 — the saturation rollup must report association without inventing
-mechanism.** Across label keys and tables the Spearman association between
-stratum saturation and unstable-item share has no consistent sign: for the
+**KT3 — the unstable share rises with stratum saturation.** Committed
+threshold: the directional prediction is killed if the Spearman correlation
+between stratum saturation and unstable share is at most zero in two or more
+of the six pairs. It fired: on every table at least two of the six pairs
+have rho ≤ 0 over the language strata, whether the share counts unstable
+items or the unstable part of the gap. Across label keys the association has
+no consistent sign: for the
 first pair alone, language gives rho 0.3 / 0.4 / −0.7 across the three
 tables, scale gives −0.60 / −0.37 / −0.95, variant gives 0.31 / −0.26 /
 −0.35, and profile's ±1.0 rests on 3 strata. The rollup prints `n_strata`
 beside every rho, and the scope block carries
-`NO_SATURATION_MECHANISM_CLAIM`; this corpus is a demonstration of why that
-code exists.
+`NO_SATURATION_MECHANISM_CLAIM`. The directional prediction does not hold on
+this corpus.
 
 **Variance components, pre-specified outcomes.** Before computing, two
 readings were fixed: a draw main-effect component indistinguishable from
@@ -216,7 +234,8 @@ misranking four models on HotpotQA). Its data remains unreleased as of
 2026-08-01, so the exact-reproduction limb stays blocked; the protocol was
 committed before seeing any of it, at
 [validation/when_agents_disagree/README.md](https://github.com/KurathSec/limen/blob/main/validation/when_agents_disagree/README.md).
-The fallback limb ran instead: a conceptual replication of the design on
+A fallback, not itself registered, ran instead and was scored against the
+registered expectations: a conceptual replication of the design on
 four open models we collected ourselves (8,000 ReAct episodes on HotpotQA
 distractor, temperature 0.7, k=10, $3.50 of inference including the
 1,200-episode pilot). The top three
