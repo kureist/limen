@@ -72,7 +72,7 @@ Multiple inputs merge: `limen report a.csv.gz b.csv.gz --out r`.
 ## In CI
 
 ```yaml
-- uses: KurathSec/limen@main
+- uses: kureist/limen@main
   with:
     report: limen-report/report.json
     require-sign-stable: "true"

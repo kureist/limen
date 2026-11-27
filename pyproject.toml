@@ -32,9 +32,9 @@ docs = ["mkdocs>=1.6", "mkdocs-material>=9"]
 limen = "limen.cli:main"
 
 [project.urls]
-Repository = "https://github.com/KurathSec/limen"
-Issues = "https://github.com/KurathSec/limen/issues"
-Changelog = "https://github.com/KurathSec/limen/blob/main/CHANGELOG.md"
+Repository = "https://github.com/kureist/limen"
+Issues = "https://github.com/kureist/limen/issues"
+Changelog = "https://github.com/kureist/limen/blob/main/CHANGELOG.md"
 
 [tool.hatch.version]
 path = "src/limen/_version.py"

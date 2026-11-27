@@ -1,7 +1,7 @@
 # Security
 
 Report vulnerabilities via GitHub private vulnerability reporting on
-`KurathSec/limen` (Security tab → "Report a vulnerability").
+`kureist/limen` (Security tab → "Report a vulnerability").
 
 Notes on limen's own surface:
 

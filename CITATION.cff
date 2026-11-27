@@ -22,8 +22,8 @@ abstract: >-
   statement about which model is better.
 type: software
 license: "MIT"
-repository-code: "https://github.com/KurathSec/limen"
-url: "https://kurathsec.github.io/limen/"
+repository-code: "https://github.com/kureist/limen"
+url: "https://kureist.github.io/limen/"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.21699645"

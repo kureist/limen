@@ -2,9 +2,9 @@ site_name: limen
 site_description: >-
   The same-configuration noise floor of an evaluation: verdict flakiness,
   sign-stability rulings, and a CI gate over repeated identical runs.
-site_url: https://kurathsec.github.io/limen/
-repo_url: https://github.com/KurathSec/limen
-repo_name: KurathSec/limen
+site_url: https://kureist.github.io/limen/
+repo_url: https://github.com/kureist/limen
+repo_name: kureist/limen
 
 theme:
   name: material

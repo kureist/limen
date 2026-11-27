@@ -226,14 +226,14 @@ the drift guard exists to be pointed at. All intervals carry the
 low-draw-levels warning at k=10.
 
 Full method, tables and scope caveats:
-[validation/on_randomness/README.md](https://github.com/KurathSec/limen/blob/main/validation/on_randomness/README.md).
+[validation/on_randomness/README.md](https://github.com/kureist/limen/blob/main/validation/on_randomness/README.md).
 
 A second close-models study is pre-registered against "When Agents Disagree
 With Themselves" (arXiv 2602.11619; 29.3% of single-run evaluations
 misranking four models on HotpotQA). Its data remains unreleased as of
 2026-08-01, so the exact-reproduction limb stays blocked; the protocol was
 committed before seeing any of it, at
-[validation/when_agents_disagree/README.md](https://github.com/KurathSec/limen/blob/main/validation/when_agents_disagree/README.md).
+[validation/when_agents_disagree/README.md](https://github.com/kureist/limen/blob/main/validation/when_agents_disagree/README.md).
 A fallback, not itself registered, ran instead and was scored against the
 registered expectations: a conceptual replication of the design on
 four open models we collected ourselves (8,000 ReAct episodes on HotpotQA
@@ -253,4 +253,4 @@ pre-registered expectation missed outright and one split; both are
 reported as measured, including the phi-4 stable-partition accuracy
 inversion that makes the verdict-stability vs path-consistency boundary
 concrete. Full scored scorecard:
-[validation/when_agents_disagree/replication/README.md](https://github.com/KurathSec/limen/blob/main/validation/when_agents_disagree/replication/README.md).
+[validation/when_agents_disagree/replication/README.md](https://github.com/kureist/limen/blob/main/validation/when_agents_disagree/replication/README.md).
