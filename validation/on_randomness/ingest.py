@@ -21,6 +21,15 @@ Mapping into limen's long verdict table:
   grader-defect check can count byte-identical patches whose resolution
   differs between runs: measured evaluation-harness nondeterminism.
 
+Swapped reports. In the released archive the harness reports of two
+configurations are in each other's directories: nano-agent DeepSWE-Preview at
+its default temperature, and r2e-gym DeepSWE-Preview at temperature 0. The
+report filenames name the configuration they belong to, and REPORT_DIRS reads
+each report from where it actually is. The pairing is then checked for every
+run: the harness lists the instances whose submitted patch was empty, and that
+list must equal the empty patches in the run's own predictions. A run that
+fails the check stops the ingest.
+
 No collected_at exists in the reports, so the drift guard reports UNAVAILABLE,
 which is the honest state for this archive.
 
@@ -45,6 +54,15 @@ from limen.readers.longcsv import write_archive  # noqa: E402
 
 TASK = "swebench_verified"
 ABSENT_SENTINEL = "<no-prediction-submitted>"
+EMPTY_HASH = "sha256:" + hashlib.sha256(b"").hexdigest()
+
+# Configuration -> (directory holding its harness reports, run directory name).
+REPORT_DIRS = {
+    "nano-agent-agentica-org_DeepSWE-Preview": (
+        "r2e-gym-agentica-org__DeepSWE-preview__temp0",
+        "traj_deepswe32b_run_{run}",
+    ),
+}
 
 
 def _find_report(run_dir: Path) -> dict[str, object] | None:
@@ -82,6 +100,19 @@ def _patch_hashes(run_dir: Path) -> dict[str, str]:
     return hashes
 
 
+def _check_pairing(
+    run_dir: Path, report: dict[str, object], hashes: dict[str, str]
+) -> None:
+    listed = set(map(str, report.get("empty_patch_ids") or []))  # type: ignore[call-overload]
+    empty = {instance for instance, digest in hashes.items() if digest == EMPTY_HASH}
+    if listed != empty:
+        raise SystemExit(
+            f"{run_dir}: the harness report does not grade these predictions: "
+            f"it lists {len(listed)} empty patches, the predictions hold "
+            f"{len(empty)}, and {len(listed & empty)} are shared"
+        )
+
+
 def ingest(archive_dir: Path, out_dir: Path) -> Path:
     rows: list[VerdictRow] = []
     configs = sorted(
@@ -93,13 +124,17 @@ def ingest(archive_dir: Path, out_dir: Path) -> Path:
     for config in configs:
         for run_dir in sorted(config.glob("run_*")):
             run = run_dir.name.split("_", 1)[1]
-            report = _find_report(run_dir)
+            report_dir = run_dir
+            if config.name in REPORT_DIRS:
+                directory, pattern = REPORT_DIRS[config.name]
+                report_dir = archive_dir / directory / pattern.format(run=run)
+            report = _find_report(report_dir)
             if report is None:
-                print(f"WARN {run_dir}: no harness report json; run skipped", file=sys.stderr)
-                continue
+                raise SystemExit(f"{report_dir}: no harness report json")
             resolved = set(map(str, report["resolved_ids"]))  # type: ignore[index]
             submitted = sorted(map(str, report["submitted_ids"]))  # type: ignore[index]
             hashes = _patch_hashes(run_dir)
+            _check_pairing(run_dir, report, hashes)
             for instance in submitted:
                 rows.append(
                     VerdictRow(

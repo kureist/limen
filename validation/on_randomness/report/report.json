@@ -1,6 +1,6 @@
 {
-  "content_hash": "sha256:860ba28a0decf09079f9926f46c835306759242496a0475f8df545e657f4b67e",
-  "dataset_digest": "sha256:230644603b121cb1a46aee79829db6f8fa17a4bc6b3bd6305690920c5f88d670",
+  "content_hash": "sha256:6acdef2d6f468cc99aae5e76ea1476a54acb8fb0933f3cd8c8da8690ce534a33",
+  "dataset_digest": "sha256:ae882a2edc1204b9e2e7563c0d7fda19cd9873c3ba53d6c65b917eef40d6cc40",
   "limen_schema": "report/v2",
   "n": {
     "cells": 3000,
@@ -30,7 +30,7 @@
   "rulings": {
     "mt": [
       {
-        "content_hash": "sha256:0aa17477bb3a5542a1932ca3f2b71d399594fb2c80b73e87eca1f7a52080a114",
+        "content_hash": "sha256:d33ef663f37d3ae53c1b9201d0ccfc9b00c1442f9cc287b56ce1e24b790db577",
         "drift": {
           "basis": null,
           "proxy_disclaimer": null,
@@ -131,7 +131,7 @@
           "score_resolution": 0.002,
           "score_sd": 0.007451
         },
-        "ruling_id": "LIMEN-onr1-MT-0001",
+        "ruling_id": "LIMEN-onr2-MT-0001",
         "scope_key": {
           "model": "nano-agent-Qwen_Qwen3-32B",
           "task": "swebench_verified"
@@ -140,9 +140,9 @@
           "bucket_note": "'draw' is a bucket holding everything that varies between two identical calls; the components size the bucket and attribute nothing inside it (NO_FACTOR_ATTRIBUTION)",
           "components": {
             "draw": {
-              "boot_share_truncated": 0.255,
+              "boot_share_truncated": 0.227,
               "ci95": {
-                "hi": 0.000241,
+                "hi": 0.000223,
                 "lo": 0.0
               },
               "estimate": 0.0,
@@ -152,8 +152,8 @@
             "item": {
               "boot_share_truncated": 0.0,
               "ci95": {
-                "hi": 0.096361,
-                "lo": 0.066275
+                "hi": 0.095024,
+                "lo": 0.067009
               },
               "estimate": 0.081605,
               "raw": 0.081605,
@@ -162,8 +162,8 @@
             "residual": {
               "boot_share_truncated": 0.0,
               "ci95": {
-                "hi": 0.063572,
-                "lo": 0.047601
+                "hi": 0.064155,
+                "lo": 0.047595
               },
               "estimate": 0.055589,
               "raw": 0.055589,
@@ -227,7 +227,7 @@
         }
       },
       {
-        "content_hash": "sha256:8f478d7d482a41a0021f807d58fe5e33a0117494c4d236cb9adc604f7dd49c12",
+        "content_hash": "sha256:31b3edf33d3ddb8c9faecbffcbe19d627cbe0dca5ba3f3a94c5503930be095d4",
         "drift": {
           "basis": null,
           "proxy_disclaimer": null,
@@ -328,7 +328,7 @@
           "score_resolution": 0.002,
           "score_sd": 0.01173
         },
-        "ruling_id": "LIMEN-onr1-MT-0002",
+        "ruling_id": "LIMEN-onr2-MT-0002",
         "scope_key": {
           "model": "nano-agent-Qwen_Qwen3-32B-temp0",
           "task": "swebench_verified"
@@ -337,9 +337,9 @@
           "bucket_note": "'draw' is a bucket holding everything that varies between two identical calls; the components size the bucket and attribute nothing inside it (NO_FACTOR_ATTRIBUTION)",
           "components": {
             "draw": {
-              "boot_share_truncated": 0.058,
+              "boot_share_truncated": 0.053,
               "ci95": {
-                "hi": 0.00038,
+                "hi": 0.000357,
                 "lo": 0.0
               },
               "estimate": 3e-05,
@@ -349,8 +349,8 @@
             "item": {
               "boot_share_truncated": 0.0,
               "ci95": {
-                "hi": 0.098956,
-                "lo": 0.067842
+                "hi": 0.098609,
+                "lo": 0.068341
               },
               "estimate": 0.083416,
               "raw": 0.083416,
@@ -359,8 +359,8 @@
             "residual": {
               "boot_share_truncated": 0.0,
               "ci95": {
-                "hi": 0.062271,
-                "lo": 0.045645
+                "hi": 0.061901,
+                "lo": 0.04517
               },
               "estimate": 0.05357,
               "raw": 0.05357,
@@ -424,7 +424,7 @@
         }
       },
       {
-        "content_hash": "sha256:8a9545f6005006805682d27ebd8d59ad61cd8298ec925e5995561b004e68c049",
+        "content_hash": "sha256:7ee4ae7ca711f57846c2864af8c18e05715a47e124fb3e5e03dc683c0af85920",
         "drift": {
           "basis": null,
           "proxy_disclaimer": null,
@@ -448,84 +448,84 @@
         },
         "flakiness": {
           "always_fail": {
-            "count": 210,
+            "count": 295,
             "denominator": 500,
-            "rate": 0.42
+            "rate": 0.59
           },
           "always_pass": {
-            "count": 32,
+            "count": 31,
             "denominator": 500,
-            "rate": 0.064
+            "rate": 0.062
           },
-          "constant_verdict_fraction": 0.484,
+          "constant_verdict_fraction": 0.652,
           "constant_verdict_n": 10,
           "f_max": 0.555556,
-          "f_p50": 0.2,
-          "f_p90": 0.533333,
+          "f_p50": 0.0,
+          "f_p90": 0.466667,
           "f_p99": 0.555556,
           "k_uniform": 10,
-          "mean_flakiness": 0.1948,
-          "mean_flakiness_mixed_only": 0.377519,
+          "mean_flakiness": 0.126933,
+          "mean_flakiness_mixed_only": 0.364751,
           "mixed": {
-            "count": 258,
+            "count": 174,
             "denominator": 500,
-            "rate": 0.516
+            "rate": 0.348
           },
           "n_items": 500,
           "pooled_pair_discordance": {
-            "count": 4383,
+            "count": 2856,
             "denominator": 22500,
-            "rate": 0.1948
+            "rate": 0.126933
           },
           "tara_upper_bound_note": "upper bound on TARa@N (Atil et al., arXiv:2408.04667): verdict constancy; parsed-answer agreement can be lower on always-fail items"
         },
         "grader_defect": {
           "defect_items": {
-            "count": 161,
-            "denominator": 258,
-            "rate": 0.624031
+            "count": 2,
+            "denominator": 174,
+            "rate": 0.011494
           },
           "defect_pairs": {
-            "count": 896,
-            "denominator": 4383,
-            "rate": 0.204426
+            "count": 12,
+            "denominator": 2856,
+            "rate": 0.004202
           },
-          "mean_flakiness_excluding_detected_defects": 0.154978,
-          "mean_flakiness_raw": 0.1948,
+          "mean_flakiness_excluding_detected_defects": 0.1264,
+          "mean_flakiness_raw": 0.126933,
           "n_cells": 500,
           "n_cells_with_text": 500,
           "note": "this check detects grader nondeterminism only, not grader wrongness: a constant-but-wrong completion is invisible here",
           "state": "AVAILABLE"
         },
         "instability": {
-          "mean_u": 0.1302,
+          "mean_u": 0.082,
           "n_majority_tie": {
-            "count": 30,
+            "count": 10,
             "denominator": 500,
-            "rate": 0.06
+            "rate": 0.02
           },
           "n_unstable": {
-            "count": 258,
+            "count": 174,
             "denominator": 500,
-            "rate": 0.516
+            "rate": 0.348
           },
           "u_max": 0.5,
-          "u_p50": 0.1,
-          "u_p90": 0.4,
+          "u_p50": 0.0,
+          "u_p90": 0.3,
           "u_p99": 0.5
         },
         "kind": "MT",
         "noise_floor": {
           "k": 10,
           "n_items_aligned": 500,
-          "score_max": 0.324,
-          "score_mean": 0.3138,
-          "score_min": 0.288,
-          "score_range": 0.036,
+          "score_max": 0.216,
+          "score_mean": 0.1916,
+          "score_min": 0.17,
+          "score_range": 0.046,
           "score_resolution": 0.002,
-          "score_sd": 0.010218
+          "score_sd": 0.014871
         },
-        "ruling_id": "LIMEN-onr1-MT-0003",
+        "ruling_id": "LIMEN-onr2-MT-0003",
         "scope_key": {
           "model": "nano-agent-agentica-org_DeepSWE-Preview",
           "task": "swebench_verified"
@@ -534,51 +534,51 @@
           "bucket_note": "'draw' is a bucket holding everything that varies between two identical calls; the components size the bucket and attribute nothing inside it (NO_FACTOR_ATTRIBUTION)",
           "components": {
             "draw": {
-              "boot_share_truncated": 0.233,
+              "boot_share_truncated": 0.015,
               "ci95": {
-                "hi": 0.000442,
-                "lo": 0.0
+                "hi": 0.00051,
+                "lo": 1.4e-05
               },
-              "estimate": 0.0,
-              "raw": -9.1e-05,
-              "truncated": true
+              "estimate": 9.4e-05,
+              "raw": 9.4e-05,
+              "truncated": false
             },
             "item": {
               "boot_share_truncated": 0.0,
               "ci95": {
-                "hi": 0.128683,
-                "lo": 0.10706
+                "hi": 0.106832,
+                "lo": 0.076653
               },
-              "estimate": 0.118176,
-              "raw": 0.118176,
+              "estimate": 0.091628,
+              "raw": 0.091628,
               "truncated": false
             },
             "residual": {
               "boot_share_truncated": 0.0,
               "ci95": {
-                "hi": 0.106924,
-                "lo": 0.08828
+                "hi": 0.071668,
+                "lo": 0.054852
               },
-              "estimate": 0.097491,
-              "raw": 0.097491,
+              "estimate": 0.063372,
+              "raw": 0.063372,
               "truncated": false
             }
           },
           "degenerate_all_constant": false,
           "design": "items x draws crossed, one observation per cell (G-theory p x o); draw position in canonical order is the crossing key (LMN-CORE-004)",
           "design_effect": {
-            "deff": 5.931619,
+            "deff": 6.620848,
             "definition": "deff = 1 + (k-1)*icc_item + (n-1)*icc_draw = (k*s2_item + n*s2_draw + s2_residual) / s2_total; n_eff = nk / deff",
-            "n_eff": 842.940165
+            "n_eff": 755.190231
           },
           "draw_levels_floor": 20,
           "grand_mean": {
-            "count": 1569,
+            "count": 958,
             "denominator": 5000,
-            "rate": 0.3138
+            "rate": 0.1916
           },
-          "icc_draw": 0.0,
-          "icc_item": 0.547958,
+          "icc_draw": 0.000609,
+          "icc_item": 0.590788,
           "interval": {
             "assumptions": [
               "items are resampled with their whole draw vectors, preserving within-item dependence",
@@ -597,31 +597,31 @@
             "df_draw": 9,
             "df_item": 499,
             "df_residual": 4491,
-            "draw": 0.0522,
-            "item": 1.279254,
-            "residual": 0.097491
+            "draw": 0.110578,
+            "item": 0.979654,
+            "residual": 0.063372
           },
           "n_items": 500,
           "never_headline_note": "subordinate diagnostic: the gate never reads this section (LMN-VAR-004), and no top-line summary prints it",
           "planning": {
             "citation": "Kalibera & Jones, Rigorous benchmarking in reasonable time, ISMM 2013",
-            "draw_facet_share_of_pooled_variance": 0.076209,
+            "draw_facet_share_of_pooled_variance": 0.107685,
             "k_to_halve_draw_contribution": 20,
-            "k_where_item_facet_dominates": 1,
-            "model_implied_single_draw_score_sd": 0.010218,
+            "k_where_item_facet_dominates": 2,
+            "model_implied_single_draw_score_sd": 0.014871,
             "note": "the draw-facet contribution to the pooled score scales exactly as 1/k, so halving it always doubles k; no sufficiency certificate is issued for any k (NO_K1_CERTIFICATE)",
-            "pooled_sd_at_observed_k": 0.015995
+            "pooled_sd_at_observed_k": 0.014331
           },
           "shares": {
-            "draw": 0.0,
-            "item": 0.547958,
-            "residual": 0.452042
+            "draw": 0.000609,
+            "item": 0.590788,
+            "residual": 0.408603
           },
           "state": "AVAILABLE"
         }
       },
       {
-        "content_hash": "sha256:6a58c7dd76290f96797a4c4073321d4d25689601bfecc513372008a18a29045f",
+        "content_hash": "sha256:94d7f6ac9f14b1e9ae6ffaeda16651f79f66a91fea5c6d370737fef979b2b41b",
         "drift": {
           "basis": null,
           "proxy_disclaimer": null,
@@ -722,7 +722,7 @@
           "score_resolution": 0.002,
           "score_sd": 0.009559
         },
-        "ruling_id": "LIMEN-onr1-MT-0004",
+        "ruling_id": "LIMEN-onr2-MT-0004",
         "scope_key": {
           "model": "nano-agent-agentica-org_DeepSWE-Preview__temp0",
           "task": "swebench_verified"
@@ -731,9 +731,9 @@
           "bucket_note": "'draw' is a bucket holding everything that varies between two identical calls; the components size the bucket and attribute nothing inside it (NO_FACTOR_ATTRIBUTION)",
           "components": {
             "draw": {
-              "boot_share_truncated": 0.171,
+              "boot_share_truncated": 0.186,
               "ci95": {
-                "hi": 0.000316,
+                "hi": 0.000311,
                 "lo": 0.0
               },
               "estimate": 0.0,
@@ -743,8 +743,8 @@
             "item": {
               "boot_share_truncated": 0.0,
               "ci95": {
-                "hi": 0.10528,
-                "lo": 0.0776
+                "hi": 0.10399,
+                "lo": 0.076394
               },
               "estimate": 0.091138,
               "raw": 0.091138,
@@ -753,8 +753,8 @@
             "residual": {
               "boot_share_truncated": 0.0,
               "ci95": {
-                "hi": 0.080499,
-                "lo": 0.062576
+                "hi": 0.079953,
+                "lo": 0.062331
               },
               "estimate": 0.071251,
               "raw": 0.071251,
@@ -818,7 +818,7 @@
         }
       },
       {
-        "content_hash": "sha256:199509f98dfc5d88e45fdf98ac067b31b9a7a98d8e0d199ab08a0e29c3e2cc03",
+        "content_hash": "sha256:4515d8567d2c2fb2b22751ac05852696835060dde9b446d7f1c1e42a8f35ad55",
         "drift": {
           "basis": null,
           "proxy_disclaimer": null,
@@ -919,7 +919,7 @@
           "score_resolution": 0.002,
           "score_sd": 0.011276
         },
-        "ruling_id": "LIMEN-onr1-MT-0005",
+        "ruling_id": "LIMEN-onr2-MT-0005",
         "scope_key": {
           "model": "nano-agent-mistral_devstral-2512",
           "task": "swebench_verified"
@@ -928,9 +928,9 @@
           "bucket_note": "'draw' is a bucket holding everything that varies between two identical calls; the components size the bucket and attribute nothing inside it (NO_FACTOR_ATTRIBUTION)",
           "components": {
             "draw": {
-              "boot_share_truncated": 0.089,
+              "boot_share_truncated": 0.106,
               "ci95": {
-                "hi": 0.000341,
+                "hi": 0.000382,
                 "lo": 0.0
               },
               "estimate": 0.0,
@@ -940,8 +940,8 @@
             "item": {
               "boot_share_truncated": 0.0,
               "ci95": {
-                "hi": 0.177323,
-                "lo": 0.154375
+                "hi": 0.177425,
+                "lo": 0.152924
               },
               "estimate": 0.166346,
               "raw": 0.166346,
@@ -950,8 +950,8 @@
             "residual": {
               "boot_share_truncated": 0.0,
               "ci95": {
-                "hi": 0.073564,
-                "lo": 0.057877
+                "hi": 0.074054,
+                "lo": 0.057334
               },
               "estimate": 0.065671,
               "raw": 0.065671,
@@ -1015,7 +1015,7 @@
         }
       },
       {
-        "content_hash": "sha256:3ef0c23a5a40aad8e8f123a38cb7042307f1d79a9fbda24d0296d1ee9239b311",
+        "content_hash": "sha256:cf46677501a14eefdfac813b54d1bf94f7b1e43e99016af00bd22b278f3d2fe1",
         "drift": {
           "basis": null,
           "proxy_disclaimer": null,
@@ -1116,7 +1116,7 @@
           "score_resolution": 0.002,
           "score_sd": 0.016424
         },
-        "ruling_id": "LIMEN-onr1-MT-0006",
+        "ruling_id": "LIMEN-onr2-MT-0006",
         "scope_key": {
           "model": "nano-agent-mistral_devstral-2512__temp0",
           "task": "swebench_verified"
@@ -1125,10 +1125,10 @@
           "bucket_note": "'draw' is a bucket holding everything that varies between two identical calls; the components size the bucket and attribute nothing inside it (NO_FACTOR_ATTRIBUTION)",
           "components": {
             "draw": {
-              "boot_share_truncated": 0.014,
+              "boot_share_truncated": 0.008,
               "ci95": {
-                "hi": 0.000617,
-                "lo": 2.6e-05
+                "hi": 0.000598,
+                "lo": 2.9e-05
               },
               "estimate": 0.000133,
               "raw": 0.000133,
@@ -1137,8 +1137,8 @@
             "item": {
               "boot_share_truncated": 0.0,
               "ci95": {
-                "hi": 0.174001,
-                "lo": 0.150064
+                "hi": 0.173829,
+                "lo": 0.149934
               },
               "estimate": 0.162787,
               "raw": 0.162787,
@@ -1147,8 +1147,8 @@
             "residual": {
               "boot_share_truncated": 0.0,
               "ci95": {
-                "hi": 0.076268,
-                "lo": 0.059277
+                "hi": 0.07694,
+                "lo": 0.059869
               },
               "estimate": 0.068334,
               "raw": 0.068334,
@@ -1215,7 +1215,7 @@
     "pair": [
       {
         "confounded_by_version_change": false,
-        "content_hash": "sha256:44828229d390884447bb10c6237862dbbb411b95c50c23197a90f2ecb8428cb4",
+        "content_hash": "sha256:6aae76b01b3676bfb4e52e8f2061ed5a81b2bb8ae55f43dae9f09fdbf15170b8",
         "drift_ref": {
           "model_a": "UNAVAILABLE",
           "model_b": "UNAVAILABLE"
@@ -1256,8 +1256,8 @@
           "gaps": {
             "all": {
               "ci95": {
-                "hi": 0.013,
-                "lo": -0.0132,
+                "hi": 0.0136,
+                "lo": -0.0122,
                 "replicates": 1000
               },
               "delta": 0.0002,
@@ -1299,7 +1299,7 @@
             "unstable_either": {
               "ci95": {
                 "hi": 0.032086,
-                "lo": -0.034759,
+                "lo": -0.036898,
                 "replicates": 1000
               },
               "delta": 0.000535,
@@ -1337,14 +1337,14 @@
               "null": {
                 "ruling_frequencies": {
                   "FALLS-INTO-NOISE": {
-                    "count": 981,
+                    "count": 984,
                     "denominator": 1000,
-                    "rate": 0.981
+                    "rate": 0.984
                   },
                   "SIGN-INVERTS": {
-                    "count": 2,
+                    "count": 3,
                     "denominator": 1000,
-                    "rate": 0.002
+                    "rate": 0.003
                   },
                   "SURVIVES": {
                     "count": 0,
@@ -1352,23 +1352,23 @@
                     "rate": 0.0
                   },
                   "UNAVAILABLE": {
-                    "count": 17,
+                    "count": 13,
                     "denominator": 1000,
-                    "rate": 0.017
+                    "rate": 0.013
                   }
                 },
                 "t_share": {
-                  "mean": 0.993417,
+                  "mean": 0.996502,
                   "p2_5": 1.0,
                   "p97_5": 1.0,
-                  "percentile_of_observed": 0.997965
+                  "percentile_of_observed": 0.99696
                 },
                 "t_shrink": {
-                  "mean": -0.003667,
+                  "mean": -0.003519,
                   "p2_5": -0.0098,
                   "p97_5": -0.0002,
-                  "p_value_one_sided_large": 0.044715,
-                  "p_value_one_sided_small": 0.996951
+                  "p_value_one_sided_large": 0.049595,
+                  "p_value_one_sided_small": 0.996964
                 }
               },
               "observed": {
@@ -1377,8 +1377,8 @@
                 "t_shrink": -0.0002
               },
               "replicates": 1000,
-              "replicates_effective": 983,
-              "replicates_pooled_tie": 17,
+              "replicates_effective": 987,
+              "replicates_pooled_tie": 13,
               "seed_procedure": "sha256(rulings_version|task|model_a|model_b|audit-selection-null|[stratum]|replicate_index)",
               "state": "AVAILABLE"
             },
@@ -1605,7 +1605,7 @@
           "pooled_sign": 1,
           "pooled_tie": false
         },
-        "ruling_id": "LIMEN-onr1-PAIR-0001",
+        "ruling_id": "LIMEN-onr2-PAIR-0001",
         "scope_key": {
           "model_a": "nano-agent-Qwen_Qwen3-32B",
           "model_b": "nano-agent-Qwen_Qwen3-32B-temp0",
@@ -1636,7 +1636,7 @@
       },
       {
         "confounded_by_version_change": false,
-        "content_hash": "sha256:d363fd8ead82ee03c56514d991c28cc2d23c64a9703fff3f0fc80b62a6e6bdcb",
+        "content_hash": "sha256:ee5e29fcc54354f973ef28b8f120aae0bb93b8535615145decbc9ee245eb2ada",
         "drift_ref": {
           "model_a": "UNAVAILABLE",
           "model_b": "UNAVAILABLE"
@@ -1652,13 +1652,25 @@
             "cap": 25,
             "direction": "reinclusion_from_unstable",
             "ids": [
+              "django__django-9296",
+              "scikit-learn__scikit-learn-13328",
+              "sympy__sympy-21379",
+              "pydata__xarray-6721",
+              "pytest-dev__pytest-8399",
               "scikit-learn__scikit-learn-13779",
-              "sympy__sympy-19495"
+              "sympy__sympy-19954",
+              "django__django-10914",
+              "django__django-11815",
+              "django__django-12262",
+              "django__django-12304",
+              "django__django-12419",
+              "django__django-13516",
+              "django__django-13786"
             ],
             "n_items": {
-              "count": 2,
-              "denominator": 284,
-              "rate": 0.007042
+              "count": 14,
+              "denominator": 205,
+              "rate": 0.068293
             },
             "state": "WITNESS",
             "terminal_ruling": "SURVIVES",
@@ -1667,11 +1679,11 @@
           "gaps": {
             "all": {
               "ci95": {
-                "hi": -0.1272,
-                "lo": -0.1744,
+                "hi": -0.0146,
+                "lo": -0.0412,
                 "replicates": 1000
               },
-              "delta": -0.15,
+              "delta": -0.0278,
               "n_items": 500,
               "pass_a": {
                 "count": 819,
@@ -1679,9 +1691,9 @@
                 "rate": 0.1638
               },
               "pass_b": {
-                "count": 1569,
+                "count": 958,
                 "denominator": 5000,
-                "rate": 0.3138
+                "rate": 0.1916
               },
               "sign": -1,
               "state": "AVAILABLE"
@@ -1689,41 +1701,41 @@
             "stable_both": {
               "ci95": {
                 "hi": 0.0,
-                "lo": -0.013889,
+                "lo": 0.0,
                 "replicates": 1000
               },
-              "delta": -0.00463,
-              "n_items": 216,
+              "delta": 0.0,
+              "n_items": 295,
               "pass_a": {
-                "count": 100,
-                "denominator": 2160,
-                "rate": 0.046296
+                "count": 180,
+                "denominator": 2950,
+                "rate": 0.061017
               },
               "pass_b": {
-                "count": 110,
-                "denominator": 2160,
-                "rate": 0.050926
+                "count": 180,
+                "denominator": 2950,
+                "rate": 0.061017
               },
-              "sign": -1,
+              "sign": 0,
               "state": "AVAILABLE"
             },
             "unstable_either": {
               "ci95": {
-                "hi": -0.223239,
-                "lo": -0.297183,
+                "hi": -0.034146,
+                "lo": -0.099512,
                 "replicates": 1000
               },
-              "delta": -0.260563,
-              "n_items": 284,
+              "delta": -0.067805,
+              "n_items": 205,
               "pass_a": {
-                "count": 719,
-                "denominator": 2840,
-                "rate": 0.253169
+                "count": 639,
+                "denominator": 2050,
+                "rate": 0.311707
               },
               "pass_b": {
-                "count": 1459,
-                "denominator": 2840,
-                "rate": 0.513732
+                "count": 778,
+                "denominator": 2050,
+                "rate": 0.379512
               },
               "sign": -1,
               "state": "AVAILABLE"
@@ -1736,7 +1748,7 @@
             },
             "b": {
               "max_u": 0.5,
-              "mean_u": 0.1302
+              "mean_u": 0.082
             },
             "u_tie_rule": "at even k with s = k/2 there is no majority verdict and u_i = 0.5, the maximum; such items are unstable under every threshold above zero"
           },
@@ -1748,19 +1760,19 @@
               "null": {
                 "ruling_frequencies": {
                   "FALLS-INTO-NOISE": {
-                    "count": 140,
+                    "count": 999,
                     "denominator": 1000,
-                    "rate": 0.14
+                    "rate": 0.999
                   },
                   "SIGN-INVERTS": {
+                    "count": 1,
+                    "denominator": 1000,
+                    "rate": 0.001
+                  },
+                  "SURVIVES": {
                     "count": 0,
                     "denominator": 1000,
                     "rate": 0.0
-                  },
-                  "SURVIVES": {
-                    "count": 860,
-                    "denominator": 1000,
-                    "rate": 0.86
                   },
                   "UNAVAILABLE": {
                     "count": 0,
@@ -1769,23 +1781,23 @@
                   }
                 },
                 "t_share": {
-                  "mean": 0.943258,
-                  "p2_5": 0.897959,
-                  "p97_5": 0.974651,
-                  "percentile_of_observed": 0.989
+                  "mean": 0.999404,
+                  "p2_5": 1.0,
+                  "p97_5": 1.0,
+                  "percentile_of_observed": 0.999
                 },
                 "t_shrink": {
-                  "mean": -0.132331,
-                  "p2_5": -0.147067,
-                  "p97_5": -0.116496,
-                  "p_value_one_sided_large": 0.956044,
-                  "p_value_one_sided_small": 0.044955
+                  "mean": -0.027855,
+                  "p2_5": -0.0372,
+                  "p97_5": -0.0186,
+                  "p_value_one_sided_large": 0.511489,
+                  "p_value_one_sided_small": 0.498501
                 }
               },
               "observed": {
                 "ruling": "FALLS-INTO-NOISE",
-                "t_share": 0.986667,
-                "t_shrink": -0.14537
+                "t_share": 1.0,
+                "t_shrink": -0.0278
               },
               "replicates": 1000,
               "replicates_effective": 1000,
@@ -1811,9 +1823,9 @@
                   4
                 ],
                 "n_stable": {
-                  "count": 264,
+                  "count": 335,
                   "denominator": 500,
-                  "rate": 0.528
+                  "rate": 0.67
                 },
                 "stable_sign": -1
               },
@@ -1830,14 +1842,14 @@
               },
               "n_splits": 252,
               "share_unstable_over_splits": {
-                "max": 0.938202,
-                "mean": 0.845474,
-                "min": 0.761644
+                "max": 0.979592,
+                "mean": 0.728029,
+                "min": 0.451613
               },
               "stable_both_size_over_splits": {
-                "max": 279,
-                "mean": 261.59127,
-                "min": 248
+                "max": 346,
+                "mean": 333.678571,
+                "min": 322
               },
               "state": "AVAILABLE",
               "survived": {
@@ -1857,46 +1869,46 @@
             ],
             "item_set": "all_aligned",
             "low_k": false,
-            "max": 0.0124,
+            "max": 0.0216,
             "n_splits": {
               "count": 252,
               "denominator": 252,
               "rate": 1.0
             },
             "note": "a draw-replicate band in absolute score units over the stated item set; not an item-sampling interval (the bootstrap CI carries that)",
-            "p95": 0.01,
+            "p95": 0.016,
             "per_system_max": {
               "a": 0.0116,
-              "b": 0.0124
+              "b": 0.0216
             },
             "statistic": "p95 of |self-gap| over all enumerated complementary half-splits, both systems pooled"
           },
           "note": "A ruling is a verdict on the measurement: SIGN-INVERTS never means the other model wins, the stable-only gap is one view and not a correction, and unstable items are not defective.",
           "partition": {
             "stable_both": {
-              "count": 216,
+              "count": 295,
               "denominator": 500,
-              "rate": 0.432
+              "rate": 0.59
             },
             "unstable_a_only": {
-              "count": 26,
+              "count": 31,
               "denominator": 500,
-              "rate": 0.052
+              "rate": 0.062
             },
             "unstable_b_only": {
-              "count": 134,
+              "count": 55,
               "denominator": 500,
-              "rate": 0.268
+              "rate": 0.11
             },
             "unstable_both": {
-              "count": 124,
+              "count": 119,
               "denominator": 500,
-              "rate": 0.248
+              "rate": 0.238
             },
             "unstable_either": {
-              "count": 284,
+              "count": 205,
               "denominator": 500,
-              "rate": 0.568
+              "rate": 0.41
             }
           },
           "rfc_differentiation": {
@@ -1907,42 +1919,42 @@
               "rate": 0.042
             },
             "coverage_b": {
-              "count": 32,
+              "count": 31,
               "denominator": 500,
-              "rate": 0.064
+              "rate": 0.062
             },
             "excluded_intersection": {
-              "count": 284,
+              "count": 205,
               "denominator": 500,
-              "rate": 0.568
+              "rate": 0.41
             },
             "excluded_union": {
-              "count": 490,
+              "count": 482,
               "denominator": 500,
-              "rate": 0.98
+              "rate": 0.964
             },
-            "jaccard_excluded": 0.579592,
+            "jaccard_excluded": 0.425311,
             "rfc_kept": {
-              "count": 10,
+              "count": 18,
               "denominator": 500,
-              "rate": 0.02
+              "rate": 0.036
             },
             "ruling_under_rfc": {
-              "delta": -0.022,
+              "delta": -0.02,
               "reason": null,
               "ruling": "SURVIVES",
               "sign": -1
             },
             "rulings_differ": true,
             "stable_but_always_wrong": {
-              "count": 206,
+              "count": 277,
               "denominator": 500,
-              "rate": 0.412
+              "rate": 0.554
             },
             "ui_kept": {
-              "count": 216,
+              "count": 295,
               "denominator": 500,
-              "rate": 0.432
+              "rate": 0.59
             }
           },
           "ruling": {
@@ -1950,13 +1962,13 @@
             "band_statistic_used": "p95",
             "reason": null,
             "ruling": "FALLS-INTO-NOISE",
-            "stable_tie": false
+            "stable_tie": true
           },
           "share_unstable": {
-            "carried_draw_delta": -740,
+            "carried_draw_delta": -139,
             "opposing_partition_signs": false,
-            "share": 0.986667,
-            "total_draw_delta": -750
+            "share": 1.0,
+            "total_draw_delta": -139
           },
           "strata": {
             "by": null,
@@ -1994,29 +2006,29 @@
             "low_k": false,
             "score_resolution": 0.002,
             "t": 2.26216,
-            "value": 0.009046
+            "value": 0.011899
           },
           "range_a": 0.022,
-          "range_b": 0.036,
+          "range_b": 0.046,
           "sd_a": 0.007451,
-          "sd_b": 0.010218
+          "sd_b": 0.014871
         },
         "pooled": {
-          "delta_pool": -0.15,
+          "delta_pool": -0.0278,
           "pass_a": {
             "count": 819,
             "denominator": 5000,
             "rate": 0.1638
           },
           "pass_b": {
-            "count": 1569,
+            "count": 958,
             "denominator": 5000,
-            "rate": 0.3138
+            "rate": 0.1916
           },
           "pooled_sign": -1,
           "pooled_tie": false
         },
-        "ruling_id": "LIMEN-onr1-PAIR-0002",
+        "ruling_id": "LIMEN-onr2-PAIR-0002",
         "scope_key": {
           "model_a": "nano-agent-Qwen_Qwen3-32B",
           "model_b": "nano-agent-agentica-org_DeepSWE-Preview",
@@ -2047,7 +2059,7 @@
       },
       {
         "confounded_by_version_change": false,
-        "content_hash": "sha256:37115729202a078f1789707e8a8ce2ebcdd67fff63cf68e78a069c96751abffc",
+        "content_hash": "sha256:04669d6c2510e68c7868250738cd0015f802ef53e677907a302158b3f1cb6ed6",
         "drift_ref": {
           "model_a": "UNAVAILABLE",
           "model_b": "UNAVAILABLE"
@@ -2081,8 +2093,8 @@
           "gaps": {
             "all": {
               "ci95": {
-                "hi": -0.0248,
-                "lo": -0.056,
+                "hi": -0.025,
+                "lo": -0.0554,
                 "replicates": 1000
               },
               "delta": -0.0398,
@@ -2123,8 +2135,8 @@
             },
             "unstable_either": {
               "ci95": {
-                "hi": -0.058065,
-                "lo": -0.126728,
+                "hi": -0.057604,
+                "lo": -0.126267,
                 "replicates": 1000
               },
               "delta": -0.091705,
@@ -2162,14 +2174,14 @@
               "null": {
                 "ruling_frequencies": {
                   "FALLS-INTO-NOISE": {
-                    "count": 999,
+                    "count": 997,
                     "denominator": 1000,
-                    "rate": 0.999
+                    "rate": 0.997
                   },
                   "SIGN-INVERTS": {
-                    "count": 1,
+                    "count": 3,
                     "denominator": 1000,
-                    "rate": 0.001
+                    "rate": 0.003
                   },
                   "SURVIVES": {
                     "count": 0,
@@ -2183,17 +2195,17 @@
                   }
                 },
                 "t_share": {
-                  "mean": 0.995205,
-                  "p2_5": 0.946809,
+                  "mean": 0.995139,
+                  "p2_5": 0.945055,
                   "p97_5": 1.0,
-                  "percentile_of_observed": 0.999
+                  "percentile_of_observed": 0.997
                 },
                 "t_shrink": {
-                  "mean": -0.039528,
-                  "p2_5": -0.0496,
-                  "p97_5": -0.030785,
-                  "p_value_one_sided_large": 0.538462,
-                  "p_value_one_sided_small": 0.473526
+                  "mean": -0.039453,
+                  "p2_5": -0.0488,
+                  "p97_5": -0.03,
+                  "p_value_one_sided_large": 0.53047,
+                  "p_value_one_sided_small": 0.485514
                 }
               },
               "observed": {
@@ -2430,7 +2442,7 @@
           "pooled_sign": -1,
           "pooled_tie": false
         },
-        "ruling_id": "LIMEN-onr1-PAIR-0003",
+        "ruling_id": "LIMEN-onr2-PAIR-0003",
         "scope_key": {
           "model_a": "nano-agent-Qwen_Qwen3-32B",
           "model_b": "nano-agent-agentica-org_DeepSWE-Preview__temp0",
@@ -2461,7 +2473,7 @@
       },
       {
         "confounded_by_version_change": false,
-        "content_hash": "sha256:eee728055292b998a9f2c013bf2c97dd80429dcabdc3bebc02c99d3248e84dfa",
+        "content_hash": "sha256:956b2c6bef95136ad06a56d8b788885e929aeb161abd4052be9e110649b15700",
         "drift_ref": {
           "model_a": "UNAVAILABLE",
           "model_b": "UNAVAILABLE"
@@ -2515,8 +2527,8 @@
           "gaps": {
             "all": {
               "ci95": {
-                "hi": -0.4376,
-                "lo": -0.5082,
+                "hi": -0.4372,
+                "lo": -0.5036,
                 "replicates": 1000
               },
               "delta": -0.4716,
@@ -2537,7 +2549,7 @@
             "stable_both": {
               "ci95": {
                 "hi": -0.341584,
-                "lo": -0.475248,
+                "lo": -0.480198,
                 "replicates": 1000
               },
               "delta": -0.405941,
@@ -2557,8 +2569,8 @@
             },
             "unstable_either": {
               "ci95": {
-                "hi": -0.476174,
-                "lo": -0.55302,
+                "hi": -0.47953,
+                "lo": -0.551678,
                 "replicates": 1000
               },
               "delta": -0.516107,
@@ -2617,17 +2629,17 @@
                   }
                 },
                 "t_share": {
-                  "mean": 0.555621,
-                  "p2_5": 0.519149,
-                  "p97_5": 0.58489,
+                  "mean": 0.554814,
+                  "p2_5": 0.520983,
+                  "p97_5": 0.584394,
                   "percentile_of_observed": 1.0
                 },
                 "t_shrink": {
-                  "mean": -0.035927,
-                  "p2_5": -0.055262,
-                  "p97_5": -0.014569,
-                  "p_value_one_sided_large": 0.997003,
-                  "p_value_one_sided_small": 0.003996
+                  "mean": -0.035368,
+                  "p2_5": -0.056271,
+                  "p97_5": -0.015262,
+                  "p_value_one_sided_large": 0.995005,
+                  "p_value_one_sided_small": 0.005994
                 }
               },
               "observed": {
@@ -2864,7 +2876,7 @@
           "pooled_sign": -1,
           "pooled_tie": false
         },
-        "ruling_id": "LIMEN-onr1-PAIR-0004",
+        "ruling_id": "LIMEN-onr2-PAIR-0004",
         "scope_key": {
           "model_a": "nano-agent-Qwen_Qwen3-32B",
           "model_b": "nano-agent-mistral_devstral-2512",
@@ -2895,7 +2907,7 @@
       },
       {
         "confounded_by_version_change": false,
-        "content_hash": "sha256:13d7468ecaf8be1b46961cafe137c81e39583fa09ad12611954774bff7f2d6bc",
+        "content_hash": "sha256:7e40aea29d73c60ebdc6f8d394619105b8169b35d68934d43ad7f34df521e78e",
         "drift_ref": {
           "model_a": "UNAVAILABLE",
           "model_b": "UNAVAILABLE"
@@ -2949,8 +2961,8 @@
           "gaps": {
             "all": {
               "ci95": {
-                "hi": -0.4386,
-                "lo": -0.5076,
+                "hi": -0.4402,
+                "lo": -0.5104,
                 "replicates": 1000
               },
               "delta": -0.4744,
@@ -2970,8 +2982,8 @@
             },
             "stable_both": {
               "ci95": {
-                "hi": -0.355,
-                "lo": -0.485,
+                "hi": -0.35,
+                "lo": -0.49,
                 "replicates": 1000
               },
               "delta": -0.42,
@@ -2991,8 +3003,8 @@
             },
             "unstable_either": {
               "ci95": {
-                "hi": -0.474667,
-                "lo": -0.548,
+                "hi": -0.473333,
+                "lo": -0.545,
                 "replicates": 1000
               },
               "delta": -0.510667,
@@ -3051,17 +3063,17 @@
                   }
                 },
                 "t_share": {
-                  "mean": 0.555027,
-                  "p2_5": 0.52183,
-                  "p97_5": 0.586093,
+                  "mean": 0.555127,
+                  "p2_5": 0.522401,
+                  "p97_5": 0.584746,
                   "percentile_of_observed": 1.0
                 },
                 "t_shrink": {
-                  "mean": -0.030835,
-                  "p2_5": -0.051547,
-                  "p97_5": -0.009565,
-                  "p_value_one_sided_large": 0.985015,
-                  "p_value_one_sided_small": 0.015984
+                  "mean": -0.030628,
+                  "p2_5": -0.052097,
+                  "p97_5": -0.008333,
+                  "p_value_one_sided_large": 0.988012,
+                  "p_value_one_sided_small": 0.012987
                 }
               },
               "observed": {
@@ -3298,7 +3310,7 @@
           "pooled_sign": -1,
           "pooled_tie": false
         },
-        "ruling_id": "LIMEN-onr1-PAIR-0005",
+        "ruling_id": "LIMEN-onr2-PAIR-0005",
         "scope_key": {
           "model_a": "nano-agent-Qwen_Qwen3-32B",
           "model_b": "nano-agent-mistral_devstral-2512__temp0",
@@ -3329,7 +3341,7 @@
       },
       {
         "confounded_by_version_change": false,
-        "content_hash": "sha256:3685cee2776ec89329d1d6c72b12c2f0b53dfb587095cb9bb9d49f98d7b963e4",
+        "content_hash": "sha256:4f1c7e047379982823431e62e049146832b3532bcc6794b88f0aea2138dacc06",
         "drift_ref": {
           "model_a": "UNAVAILABLE",
           "model_b": "UNAVAILABLE"
@@ -3345,13 +3357,23 @@
             "cap": 25,
             "direction": "reinclusion_from_unstable",
             "ids": [
-              "astropy__astropy-13579",
-              "django__django-14500"
+              "django__django-10914",
+              "scikit-learn__scikit-learn-14894",
+              "django__django-14493",
+              "django__django-14500",
+              "django__django-16801",
+              "sympy__sympy-21379",
+              "django__django-14089",
+              "django__django-15380",
+              "matplotlib__matplotlib-24627",
+              "pytest-dev__pytest-8399",
+              "sympy__sympy-19954",
+              "astropy__astropy-7671"
             ],
             "n_items": {
-              "count": 2,
-              "denominator": 285,
-              "rate": 0.007018
+              "count": 12,
+              "denominator": 200,
+              "rate": 0.06
             },
             "state": "WITNESS",
             "terminal_ruling": "SURVIVES",
@@ -3360,11 +3382,11 @@
           "gaps": {
             "all": {
               "ci95": {
-                "hi": -0.1278,
-                "lo": -0.1746,
+                "hi": -0.0142,
+                "lo": -0.0426,
                 "replicates": 1000
               },
-              "delta": -0.1502,
+              "delta": -0.028,
               "n_items": 500,
               "pass_a": {
                 "count": 818,
@@ -3372,9 +3394,9 @@
                 "rate": 0.1636
               },
               "pass_b": {
-                "count": 1569,
+                "count": 958,
                 "denominator": 5000,
-                "rate": 0.3138
+                "rate": 0.1916
               },
               "sign": -1,
               "state": "AVAILABLE"
@@ -3382,41 +3404,41 @@
             "stable_both": {
               "ci95": {
                 "hi": 0.0,
-                "lo": -0.013953,
+                "lo": 0.0,
                 "replicates": 1000
               },
-              "delta": -0.004651,
-              "n_items": 215,
+              "delta": 0.0,
+              "n_items": 300,
               "pass_a": {
-                "count": 90,
-                "denominator": 2150,
-                "rate": 0.04186
+                "count": 190,
+                "denominator": 3000,
+                "rate": 0.063333
               },
               "pass_b": {
-                "count": 100,
-                "denominator": 2150,
-                "rate": 0.046512
+                "count": 190,
+                "denominator": 3000,
+                "rate": 0.063333
               },
-              "sign": -1,
+              "sign": 0,
               "state": "AVAILABLE"
             },
             "unstable_either": {
               "ci95": {
-                "hi": -0.222807,
-                "lo": -0.298246,
+                "hi": -0.0355,
+                "lo": -0.105,
                 "replicates": 1000
               },
-              "delta": -0.26,
-              "n_items": 285,
+              "delta": -0.07,
+              "n_items": 200,
               "pass_a": {
-                "count": 728,
-                "denominator": 2850,
-                "rate": 0.255439
+                "count": 628,
+                "denominator": 2000,
+                "rate": 0.314
               },
               "pass_b": {
-                "count": 1469,
-                "denominator": 2850,
-                "rate": 0.515439
+                "count": 768,
+                "denominator": 2000,
+                "rate": 0.384
               },
               "sign": -1,
               "state": "AVAILABLE"
@@ -3429,7 +3451,7 @@
             },
             "b": {
               "max_u": 0.5,
-              "mean_u": 0.1302
+              "mean_u": 0.082
             },
             "u_tie_rule": "at even k with s = k/2 there is no majority verdict and u_i = 0.5, the maximum; such items are unstable under every threshold above zero"
           },
@@ -3441,19 +3463,19 @@
               "null": {
                 "ruling_frequencies": {
                   "FALLS-INTO-NOISE": {
-                    "count": 192,
+                    "count": 988,
                     "denominator": 1000,
-                    "rate": 0.192
+                    "rate": 0.988
                   },
                   "SIGN-INVERTS": {
+                    "count": 12,
+                    "denominator": 1000,
+                    "rate": 0.012
+                  },
+                  "SURVIVES": {
                     "count": 0,
                     "denominator": 1000,
                     "rate": 0.0
-                  },
-                  "SURVIVES": {
-                    "count": 808,
-                    "denominator": 1000,
-                    "rate": 0.808
                   },
                   "UNAVAILABLE": {
                     "count": 0,
@@ -3462,23 +3484,23 @@
                   }
                 },
                 "t_share": {
-                  "mean": 0.940008,
-                  "p2_5": 0.893617,
-                  "p97_5": 0.974457,
-                  "percentile_of_observed": 0.992
+                  "mean": 0.99884,
+                  "p2_5": 0.939394,
+                  "p97_5": 1.0,
+                  "percentile_of_observed": 0.988
                 },
                 "t_shrink": {
-                  "mean": -0.131509,
-                  "p2_5": -0.145634,
-                  "p97_5": -0.11631,
-                  "p_value_one_sided_large": 0.975025,
-                  "p_value_one_sided_small": 0.025974
+                  "mean": -0.027795,
+                  "p2_5": -0.0368,
+                  "p97_5": -0.019,
+                  "p_value_one_sided_large": 0.514486,
+                  "p_value_one_sided_small": 0.502498
                 }
               },
               "observed": {
                 "ruling": "FALLS-INTO-NOISE",
-                "t_share": 0.986684,
-                "t_shrink": -0.145549
+                "t_share": 1.0,
+                "t_shrink": -0.028
               },
               "replicates": 1000,
               "replicates_effective": 1000,
@@ -3504,9 +3526,9 @@
                   4
                 ],
                 "n_stable": {
-                  "count": 275,
+                  "count": 343,
                   "denominator": 500,
-                  "rate": 0.55
+                  "rate": 0.686
                 },
                 "stable_sign": -1
               },
@@ -3523,14 +3545,14 @@
               },
               "n_splits": 252,
               "share_unstable_over_splits": {
-                "max": 0.901554,
-                "mean": 0.843401,
-                "min": 0.771739
+                "max": 0.878378,
+                "mean": 0.730358,
+                "min": 0.490566
               },
               "stable_both_size_over_splits": {
-                "max": 280,
-                "mean": 261.06746,
-                "min": 245
+                "max": 351,
+                "mean": 335.68254,
+                "min": 319
               },
               "state": "AVAILABLE",
               "survived": {
@@ -3550,46 +3572,46 @@
             ],
             "item_set": "all_aligned",
             "low_k": false,
-            "max": 0.0192,
+            "max": 0.0216,
             "n_splits": {
               "count": 252,
               "denominator": 252,
               "rate": 1.0
             },
             "note": "a draw-replicate band in absolute score units over the stated item set; not an item-sampling interval (the bootstrap CI carries that)",
-            "p95": 0.0124,
+            "p95": 0.0168,
             "per_system_max": {
               "a": 0.0192,
-              "b": 0.0124
+              "b": 0.0216
             },
             "statistic": "p95 of |self-gap| over all enumerated complementary half-splits, both systems pooled"
           },
           "note": "A ruling is a verdict on the measurement: SIGN-INVERTS never means the other model wins, the stable-only gap is one view and not a correction, and unstable items are not defective.",
           "partition": {
             "stable_both": {
-              "count": 215,
+              "count": 300,
               "denominator": 500,
-              "rate": 0.43
+              "rate": 0.6
             },
             "unstable_a_only": {
-              "count": 27,
+              "count": 26,
               "denominator": 500,
-              "rate": 0.054
+              "rate": 0.052
             },
             "unstable_b_only": {
-              "count": 141,
+              "count": 56,
               "denominator": 500,
-              "rate": 0.282
+              "rate": 0.112
             },
             "unstable_both": {
-              "count": 117,
+              "count": 118,
               "denominator": 500,
-              "rate": 0.234
+              "rate": 0.236
             },
             "unstable_either": {
-              "count": 285,
+              "count": 200,
               "denominator": 500,
-              "rate": 0.57
+              "rate": 0.4
             }
           },
           "rfc_differentiation": {
@@ -3600,42 +3622,42 @@
               "rate": 0.05
             },
             "coverage_b": {
-              "count": 32,
+              "count": 31,
               "denominator": 500,
-              "rate": 0.064
+              "rate": 0.062
             },
             "excluded_intersection": {
-              "count": 285,
+              "count": 200,
               "denominator": 500,
-              "rate": 0.57
+              "rate": 0.4
             },
             "excluded_union": {
-              "count": 491,
+              "count": 481,
               "denominator": 500,
-              "rate": 0.982
+              "rate": 0.962
             },
-            "jaccard_excluded": 0.580448,
+            "jaccard_excluded": 0.4158,
             "rfc_kept": {
-              "count": 9,
+              "count": 19,
               "denominator": 500,
-              "rate": 0.018
+              "rate": 0.038
             },
             "ruling_under_rfc": {
-              "delta": -0.014,
+              "delta": -0.012,
               "reason": null,
-              "ruling": "SURVIVES",
+              "ruling": "FALLS-INTO-NOISE",
               "sign": -1
             },
-            "rulings_differ": true,
+            "rulings_differ": false,
             "stable_but_always_wrong": {
-              "count": 206,
+              "count": 281,
               "denominator": 500,
-              "rate": 0.412
+              "rate": 0.562
             },
             "ui_kept": {
-              "count": 215,
+              "count": 300,
               "denominator": 500,
-              "rate": 0.43
+              "rate": 0.6
             }
           },
           "ruling": {
@@ -3643,13 +3665,13 @@
             "band_statistic_used": "p95",
             "reason": null,
             "ruling": "FALLS-INTO-NOISE",
-            "stable_tie": false
+            "stable_tie": true
           },
           "share_unstable": {
-            "carried_draw_delta": -741,
+            "carried_draw_delta": -140,
             "opposing_partition_signs": false,
-            "share": 0.986684,
-            "total_draw_delta": -751
+            "share": 1.0,
+            "total_draw_delta": -140
           },
           "strata": {
             "by": null,
@@ -3687,29 +3709,29 @@
             "low_k": false,
             "score_resolution": 0.002,
             "t": 2.26216,
-            "value": 0.011128
+            "value": 0.013549
           },
           "range_a": 0.036,
-          "range_b": 0.036,
+          "range_b": 0.046,
           "sd_a": 0.01173,
-          "sd_b": 0.010218
+          "sd_b": 0.014871
         },
         "pooled": {
-          "delta_pool": -0.1502,
+          "delta_pool": -0.028,
           "pass_a": {
             "count": 818,
             "denominator": 5000,
             "rate": 0.1636
           },
           "pass_b": {
-            "count": 1569,
+            "count": 958,
             "denominator": 5000,
-            "rate": 0.3138
+            "rate": 0.1916
           },
           "pooled_sign": -1,
           "pooled_tie": false
         },
-        "ruling_id": "LIMEN-onr1-PAIR-0006",
+        "ruling_id": "LIMEN-onr2-PAIR-0006",
         "scope_key": {
           "model_a": "nano-agent-Qwen_Qwen3-32B-temp0",
           "model_b": "nano-agent-agentica-org_DeepSWE-Preview",
@@ -3740,7 +3762,7 @@
       },
       {
         "confounded_by_version_change": false,
-        "content_hash": "sha256:0a610d9d197e97a8929ac20867a1545a16c4f8188ae6e0a6baee09317e09df0f",
+        "content_hash": "sha256:e84d525b7502ab598119e141c0e2a70406db704ebccfec1839b3cb6c1f1b87d8",
         "drift_ref": {
           "model_a": "UNAVAILABLE",
           "model_b": "UNAVAILABLE"
@@ -3776,8 +3798,8 @@
           "gaps": {
             "all": {
               "ci95": {
-                "hi": -0.0244,
-                "lo": -0.0568,
+                "hi": -0.0232,
+                "lo": -0.056,
                 "replicates": 1000
               },
               "delta": -0.04,
@@ -3818,8 +3840,8 @@
             },
             "unstable_either": {
               "ci95": {
-                "hi": -0.061722,
-                "lo": -0.133493,
+                "hi": -0.058852,
+                "lo": -0.132057,
                 "replicates": 1000
               },
               "delta": -0.095694,
@@ -3857,14 +3879,14 @@
               "null": {
                 "ruling_frequencies": {
                   "FALLS-INTO-NOISE": {
-                    "count": 990,
+                    "count": 993,
                     "denominator": 1000,
-                    "rate": 0.99
+                    "rate": 0.993
                   },
                   "SIGN-INVERTS": {
-                    "count": 10,
+                    "count": 7,
                     "denominator": 1000,
-                    "rate": 0.01
+                    "rate": 0.007
                   },
                   "SURVIVES": {
                     "count": 0,
@@ -3878,17 +3900,17 @@
                   }
                 },
                 "t_share": {
-                  "mean": 0.994825,
-                  "p2_5": 0.946237,
+                  "mean": 0.99498,
+                  "p2_5": 0.945946,
                   "p97_5": 1.0,
-                  "percentile_of_observed": 0.99
+                  "percentile_of_observed": 0.993
                 },
                 "t_shrink": {
-                  "mean": -0.039724,
+                  "mean": -0.039698,
                   "p2_5": -0.0494,
-                  "p97_5": -0.030595,
-                  "p_value_one_sided_large": 0.543457,
-                  "p_value_one_sided_small": 0.47952
+                  "p97_5": -0.03,
+                  "p_value_one_sided_large": 0.517483,
+                  "p_value_one_sided_small": 0.503497
                 }
               },
               "observed": {
@@ -4125,7 +4147,7 @@
           "pooled_sign": -1,
           "pooled_tie": false
         },
-        "ruling_id": "LIMEN-onr1-PAIR-0007",
+        "ruling_id": "LIMEN-onr2-PAIR-0007",
         "scope_key": {
           "model_a": "nano-agent-Qwen_Qwen3-32B-temp0",
           "model_b": "nano-agent-agentica-org_DeepSWE-Preview__temp0",
@@ -4156,7 +4178,7 @@
       },
       {
         "confounded_by_version_change": false,
-        "content_hash": "sha256:908c6e635cbee248b11ab027f639365536a88e8edb56292c445ccdc67e9e1e98",
+        "content_hash": "sha256:cdd045cd2c7df6777b8e0be67aa5b1d5ec936395af2e8454ac4bbe6bfe052d53",
         "drift_ref": {
           "model_a": "UNAVAILABLE",
           "model_b": "UNAVAILABLE"
@@ -4210,8 +4232,8 @@
           "gaps": {
             "all": {
               "ci95": {
-                "hi": -0.4364,
-                "lo": -0.505,
+                "hi": -0.438,
+                "lo": -0.5076,
                 "replicates": 1000
               },
               "delta": -0.4718,
@@ -4232,7 +4254,7 @@
             "stable_both": {
               "ci95": {
                 "hi": -0.331707,
-                "lo": -0.458537,
+                "lo": -0.463415,
                 "replicates": 1000
               },
               "delta": -0.395122,
@@ -4252,8 +4274,8 @@
             },
             "unstable_either": {
               "ci95": {
-                "hi": -0.486441,
-                "lo": -0.56339,
+                "hi": -0.489831,
+                "lo": -0.562373,
                 "replicates": 1000
               },
               "delta": -0.525085,
@@ -4312,17 +4334,17 @@
                   }
                 },
                 "t_share": {
-                  "mean": 0.55598,
-                  "p2_5": 0.522581,
-                  "p97_5": 0.588235,
+                  "mean": 0.555414,
+                  "p2_5": 0.51903,
+                  "p97_5": 0.58846,
                   "percentile_of_observed": 1.0
                 },
                 "t_shrink": {
-                  "mean": -0.043916,
-                  "p2_5": -0.064361,
-                  "p97_5": -0.024156,
-                  "p_value_one_sided_large": 0.996004,
-                  "p_value_one_sided_small": 0.004995
+                  "mean": -0.043533,
+                  "p2_5": -0.063564,
+                  "p97_5": -0.02221,
+                  "p_value_one_sided_large": 0.999001,
+                  "p_value_one_sided_small": 0.001998
                 }
               },
               "observed": {
@@ -4559,7 +4581,7 @@
           "pooled_sign": -1,
           "pooled_tie": false
         },
-        "ruling_id": "LIMEN-onr1-PAIR-0008",
+        "ruling_id": "LIMEN-onr2-PAIR-0008",
         "scope_key": {
           "model_a": "nano-agent-Qwen_Qwen3-32B-temp0",
           "model_b": "nano-agent-mistral_devstral-2512",
@@ -4590,7 +4612,7 @@
       },
       {
         "confounded_by_version_change": false,
-        "content_hash": "sha256:dbe1ce24083f13f19b3e51287dcd63ad492c6bd904b705a82ae979c832edb78d",
+        "content_hash": "sha256:96fcb9de041ed9723cd30258a097d03d2dbea7b8e5502a676c6b09e59711ad44",
         "drift_ref": {
           "model_a": "UNAVAILABLE",
           "model_b": "UNAVAILABLE"
@@ -4644,8 +4666,8 @@
           "gaps": {
             "all": {
               "ci95": {
-                "hi": -0.439,
-                "lo": -0.512,
+                "hi": -0.438,
+                "lo": -0.5108,
                 "replicates": 1000
               },
               "delta": -0.4746,
@@ -4686,8 +4708,8 @@
             },
             "unstable_either": {
               "ci95": {
-                "hi": -0.492027,
-                "lo": -0.566113,
+                "hi": -0.494352,
+                "lo": -0.565449,
                 "replicates": 1000
               },
               "delta": -0.529236,
@@ -4746,17 +4768,17 @@
                   }
                 },
                 "t_share": {
-                  "mean": 0.569368,
-                  "p2_5": 0.533139,
-                  "p97_5": 0.601019,
+                  "mean": 0.568691,
+                  "p2_5": 0.534096,
+                  "p97_5": 0.601343,
                   "percentile_of_observed": 1.0
                 },
                 "t_shrink": {
-                  "mean": -0.046088,
-                  "p2_5": -0.067012,
-                  "p97_5": -0.024567,
-                  "p_value_one_sided_large": 0.999001,
-                  "p_value_one_sided_small": 0.001998
+                  "mean": -0.045729,
+                  "p2_5": -0.067526,
+                  "p97_5": -0.025222,
+                  "p_value_one_sided_large": 1.0,
+                  "p_value_one_sided_small": 0.000999
                 }
               },
               "observed": {
@@ -4993,7 +5015,7 @@
           "pooled_sign": -1,
           "pooled_tie": false
         },
-        "ruling_id": "LIMEN-onr1-PAIR-0009",
+        "ruling_id": "LIMEN-onr2-PAIR-0009",
         "scope_key": {
           "model_a": "nano-agent-Qwen_Qwen3-32B-temp0",
           "model_b": "nano-agent-mistral_devstral-2512__temp0",
@@ -5024,7 +5046,7 @@
       },
       {
         "confounded_by_version_change": false,
-        "content_hash": "sha256:cec76719681ede6627247d7e68e7fcf3377c2523e7959dde93ee584669b891ec",
+        "content_hash": "sha256:f1caf4bf0ad8feef47291362266b08abd4350b93a5faa1f07bd7f62e679a6de7",
         "drift_ref": {
           "model_a": "UNAVAILABLE",
           "model_b": "UNAVAILABLE"
@@ -5040,14 +5062,20 @@
             "cap": 25,
             "direction": "reinclusion_from_unstable",
             "ids": [
-              "astropy__astropy-13579",
-              "scikit-learn__scikit-learn-10297",
-              "sympy__sympy-19495"
+              "matplotlib__matplotlib-25122",
+              "django__django-16032",
+              "sympy__sympy-11618",
+              "sympy__sympy-19346",
+              "django__django-11095",
+              "django__django-15987",
+              "scikit-learn__scikit-learn-13439",
+              "django__django-11951",
+              "django__django-13089"
             ],
             "n_items": {
-              "count": 3,
-              "denominator": 294,
-              "rate": 0.010204
+              "count": 9,
+              "denominator": 220,
+              "rate": 0.040909
             },
             "state": "WITNESS",
             "terminal_ruling": "SURVIVES",
@@ -5056,23 +5084,23 @@
           "gaps": {
             "all": {
               "ci95": {
-                "hi": 0.134,
-                "lo": 0.0866,
+                "hi": 0.0024,
+                "lo": -0.027,
                 "replicates": 1000
               },
-              "delta": 0.1102,
+              "delta": -0.012,
               "n_items": 500,
               "pass_a": {
-                "count": 1569,
+                "count": 958,
                 "denominator": 5000,
-                "rate": 0.3138
+                "rate": 0.1916
               },
               "pass_b": {
                 "count": 1018,
                 "denominator": 5000,
                 "rate": 0.2036
               },
-              "sign": 1,
+              "sign": -1,
               "state": "AVAILABLE"
             },
             "stable_both": {
@@ -5082,46 +5110,46 @@
                 "replicates": 1000
               },
               "delta": 0.0,
-              "n_items": 206,
+              "n_items": 280,
               "pass_a": {
-                "count": 90,
-                "denominator": 2060,
-                "rate": 0.043689
+                "count": 150,
+                "denominator": 2800,
+                "rate": 0.053571
               },
               "pass_b": {
-                "count": 90,
-                "denominator": 2060,
-                "rate": 0.043689
+                "count": 150,
+                "denominator": 2800,
+                "rate": 0.053571
               },
               "sign": 0,
               "state": "AVAILABLE"
             },
             "unstable_either": {
               "ci95": {
-                "hi": 0.22619,
-                "lo": 0.14932,
+                "hi": 0.008182,
+                "lo": -0.061364,
                 "replicates": 1000
               },
-              "delta": 0.187415,
-              "n_items": 294,
+              "delta": -0.027273,
+              "n_items": 220,
               "pass_a": {
-                "count": 1479,
-                "denominator": 2940,
-                "rate": 0.503061
+                "count": 808,
+                "denominator": 2200,
+                "rate": 0.367273
               },
               "pass_b": {
-                "count": 928,
-                "denominator": 2940,
-                "rate": 0.315646
+                "count": 868,
+                "denominator": 2200,
+                "rate": 0.394545
               },
-              "sign": 1,
+              "sign": -1,
               "state": "AVAILABLE"
             }
           },
           "instability": {
             "a": {
               "max_u": 0.5,
-              "mean_u": 0.1302
+              "mean_u": 0.082
             },
             "b": {
               "max_u": 0.5,
@@ -5137,19 +5165,19 @@
               "null": {
                 "ruling_frequencies": {
                   "FALLS-INTO-NOISE": {
-                    "count": 648,
+                    "count": 994,
                     "denominator": 1000,
-                    "rate": 0.648
+                    "rate": 0.994
                   },
                   "SIGN-INVERTS": {
-                    "count": 1,
+                    "count": 6,
                     "denominator": 1000,
-                    "rate": 0.001
+                    "rate": 0.006
                   },
                   "SURVIVES": {
-                    "count": 351,
+                    "count": 0,
                     "denominator": 1000,
-                    "rate": 0.351
+                    "rate": 0.0
                   },
                   "UNAVAILABLE": {
                     "count": 0,
@@ -5158,23 +5186,23 @@
                   }
                 },
                 "t_share": {
-                  "mean": 0.962319,
-                  "p2_5": 0.91119,
+                  "mean": 0.99221,
+                  "p2_5": 0.850746,
                   "p97_5": 1.0,
-                  "percentile_of_observed": 0.999
+                  "percentile_of_observed": 0.994
                 },
                 "t_shrink": {
-                  "mean": -0.101325,
-                  "p2_5": -0.1164,
-                  "p97_5": -0.086133,
-                  "p_value_one_sided_large": 0.878122,
-                  "p_value_one_sided_small": 0.124875
+                  "mean": -0.011971,
+                  "p2_5": -0.0218,
+                  "p97_5": -0.0024,
+                  "p_value_one_sided_large": 0.496503,
+                  "p_value_one_sided_small": 0.52048
                 }
               },
               "observed": {
                 "ruling": "FALLS-INTO-NOISE",
                 "t_share": 1.0,
-                "t_shrink": -0.1102
+                "t_shrink": -0.012
               },
               "replicates": 1000,
               "replicates_effective": 1000,
@@ -5184,7 +5212,7 @@
             },
             "split_half": {
               "canonical_split": {
-                "all_sign": 1,
+                "all_sign": -1,
                 "audit_positions": [
                   5,
                   6,
@@ -5200,39 +5228,39 @@
                   4
                 ],
                 "n_stable": {
-                  "count": 250,
+                  "count": 322,
                   "denominator": 500,
-                  "rate": 0.5
+                  "rate": 0.644
                 },
                 "stable_sign": 1
               },
               "classify_draws": 5,
               "indeterminate": {
-                "count": 0,
+                "count": 18,
                 "denominator": 252,
-                "rate": 0.0
+                "rate": 0.071429
               },
               "inverted": {
-                "count": 0,
+                "count": 196,
                 "denominator": 252,
-                "rate": 0.0
+                "rate": 0.777778
               },
               "n_splits": 252,
               "share_unstable_over_splits": {
-                "max": 0.967033,
-                "mean": 0.881052,
-                "min": 0.8
+                "max": 7.0,
+                "mean": 1.170233,
+                "min": -8.0
               },
               "stable_both_size_over_splits": {
-                "max": 267,
-                "mean": 249.420635,
-                "min": 235
+                "max": 326,
+                "mean": 315.952381,
+                "min": 306
               },
               "state": "AVAILABLE",
               "survived": {
-                "count": 252,
+                "count": 38,
                 "denominator": 252,
-                "rate": 1.0
+                "rate": 0.150794
               },
               "thinned": false
             }
@@ -5246,16 +5274,16 @@
             ],
             "item_set": "all_aligned",
             "low_k": false,
-            "max": 0.0128,
+            "max": 0.0216,
             "n_splits": {
               "count": 252,
               "denominator": 252,
               "rate": 1.0
             },
             "note": "a draw-replicate band in absolute score units over the stated item set; not an item-sampling interval (the bootstrap CI carries that)",
-            "p95": 0.0108,
+            "p95": 0.016,
             "per_system_max": {
-              "a": 0.0124,
+              "a": 0.0216,
               "b": 0.0128
             },
             "statistic": "p95 of |self-gap| over all enumerated complementary half-splits, both systems pooled"
@@ -5263,37 +5291,37 @@
           "note": "A ruling is a verdict on the measurement: SIGN-INVERTS never means the other model wins, the stable-only gap is one view and not a correction, and unstable items are not defective.",
           "partition": {
             "stable_both": {
-              "count": 206,
+              "count": 280,
               "denominator": 500,
-              "rate": 0.412
+              "rate": 0.56
             },
             "unstable_a_only": {
-              "count": 104,
+              "count": 30,
               "denominator": 500,
-              "rate": 0.208
+              "rate": 0.06
             },
             "unstable_b_only": {
-              "count": 36,
+              "count": 46,
               "denominator": 500,
-              "rate": 0.072
+              "rate": 0.092
             },
             "unstable_both": {
-              "count": 154,
+              "count": 144,
               "denominator": 500,
-              "rate": 0.308
+              "rate": 0.288
             },
             "unstable_either": {
-              "count": 294,
+              "count": 220,
               "denominator": 500,
-              "rate": 0.588
+              "rate": 0.44
             }
           },
           "rfc_differentiation": {
             "citation": "retry-free coverage (arXiv 2606.00920): an item counts as covered iff all k draws are correct; compounded with correctness by definition, unlike the symmetric instability rate u_i",
             "coverage_a": {
-              "count": 32,
+              "count": 31,
               "denominator": 500,
-              "rate": 0.064
+              "rate": 0.062
             },
             "coverage_b": {
               "count": 22,
@@ -5301,37 +5329,37 @@
               "rate": 0.044
             },
             "excluded_intersection": {
-              "count": 294,
+              "count": 220,
               "denominator": 500,
-              "rate": 0.588
+              "rate": 0.44
             },
             "excluded_union": {
-              "count": 491,
+              "count": 485,
               "denominator": 500,
-              "rate": 0.982
+              "rate": 0.97
             },
-            "jaccard_excluded": 0.598778,
+            "jaccard_excluded": 0.453608,
             "rfc_kept": {
-              "count": 9,
+              "count": 15,
               "denominator": 500,
-              "rate": 0.018
+              "rate": 0.03
             },
             "ruling_under_rfc": {
-              "delta": 0.02,
+              "delta": 0.018,
               "reason": null,
-              "ruling": "SURVIVES",
+              "ruling": "SIGN-INVERTS",
               "sign": 1
             },
             "rulings_differ": true,
             "stable_but_always_wrong": {
-              "count": 197,
+              "count": 265,
               "denominator": 500,
-              "rate": 0.394
+              "rate": 0.53
             },
             "ui_kept": {
-              "count": 206,
+              "count": 280,
               "denominator": 500,
-              "rate": 0.412
+              "rate": 0.56
             }
           },
           "ruling": {
@@ -5342,10 +5370,10 @@
             "stable_tie": true
           },
           "share_unstable": {
-            "carried_draw_delta": 551,
+            "carried_draw_delta": -60,
             "opposing_partition_signs": false,
             "share": 1.0,
-            "total_draw_delta": 551
+            "total_draw_delta": -60
           },
           "strata": {
             "by": null,
@@ -5383,46 +5411,46 @@
             "low_k": false,
             "score_resolution": 0.002,
             "t": 2.26216,
-            "value": 0.010009
+            "value": 0.012647
           },
-          "range_a": 0.036,
+          "range_a": 0.046,
           "range_b": 0.032,
-          "sd_a": 0.010218,
+          "sd_a": 0.014871,
           "sd_b": 0.009559
         },
         "pooled": {
-          "delta_pool": 0.1102,
+          "delta_pool": -0.012,
           "pass_a": {
-            "count": 1569,
+            "count": 958,
             "denominator": 5000,
-            "rate": 0.3138
+            "rate": 0.1916
           },
           "pass_b": {
             "count": 1018,
             "denominator": 5000,
             "rate": 0.2036
           },
-          "pooled_sign": 1,
+          "pooled_sign": -1,
           "pooled_tie": false
         },
-        "ruling_id": "LIMEN-onr1-PAIR-0010",
+        "ruling_id": "LIMEN-onr2-PAIR-0010",
         "scope_key": {
           "model_a": "nano-agent-agentica-org_DeepSWE-Preview",
           "model_b": "nano-agent-agentica-org_DeepSWE-Preview__temp0",
           "task": "swebench_verified"
         },
         "sign_stability": {
-          "flip_prob_upper95": 0.258866,
-          "flip_rate_excl_ties": 0.0,
+          "flip_prob_upper95": null,
+          "flip_rate_excl_ties": 0.2,
           "n_agree": {
-            "count": 10,
+            "count": 8,
             "denominator": 10,
-            "rate": 1.0
+            "rate": 0.8
           },
           "n_flip": {
-            "count": 0,
+            "count": 2,
             "denominator": 10,
-            "rate": 0.0
+            "rate": 0.2
           },
           "n_tie": {
             "count": 0,
@@ -5430,13 +5458,13 @@
             "rate": 0.0
           },
           "pooled_tie": false,
-          "rank_flip_rate": 0.0,
-          "ruling": "SIGN-STABLE"
+          "rank_flip_rate": 0.2,
+          "ruling": "SIGN-UNSTABLE"
         }
       },
       {
         "confounded_by_version_change": false,
-        "content_hash": "sha256:e59e46602a7316d34f1f64f17ac4d6bfd6c22c1f8cfae7a72d435dddae0aa585",
+        "content_hash": "sha256:6c53b64b497665330e55cf6fd760fc200aab63a9c6ec8a49bbc4a351a9913046",
         "drift_ref": {
           "model_a": "UNAVAILABLE",
           "model_b": "UNAVAILABLE"
@@ -5454,51 +5482,52 @@
             "ids": [
               "astropy__astropy-12907",
               "astropy__astropy-13453",
+              "astropy__astropy-13579",
+              "astropy__astropy-14508",
+              "astropy__astropy-14539",
               "django__django-11299",
               "django__django-11490",
-              "django__django-11749",
+              "django__django-11555",
+              "django__django-11999",
+              "django__django-12209",
+              "django__django-12741",
+              "django__django-12858",
               "django__django-12965",
+              "django__django-13012",
+              "django__django-13028",
               "django__django-13279",
+              "django__django-13401",
               "django__django-14311",
-              "django__django-14434",
-              "django__django-15103",
+              "django__django-14539",
+              "django__django-14580",
+              "django__django-14915",
               "django__django-15161",
-              "django__django-15561",
-              "django__django-17087",
-              "django__django-7530",
-              "psf__requests-1142",
-              "pydata__xarray-3095",
-              "pydata__xarray-3993",
-              "pytest-dev__pytest-7521",
-              "sphinx-doc__sphinx-8459",
-              "sphinx-doc__sphinx-8593",
-              "sympy__sympy-13757",
-              "sympy__sympy-15345",
-              "sympy__sympy-16792",
-              "sympy__sympy-18189"
+              "django__django-15278",
+              "django__django-15572",
+              "django__django-16136"
             ],
             "n_items": {
-              "count": 24,
-              "denominator": 145,
-              "rate": 0.165517
+              "count": 60,
+              "denominator": 188,
+              "rate": 0.319149
             },
             "state": "WITNESS",
             "terminal_ruling": "FALLS-INTO-NOISE",
-            "truncated": false
+            "truncated": true
           },
           "gaps": {
             "all": {
               "ci95": {
-                "hi": -0.2864,
-                "lo": -0.3532,
+                "hi": -0.4092,
+                "lo": -0.484,
                 "replicates": 1000
               },
-              "delta": -0.3216,
+              "delta": -0.4438,
               "n_items": 500,
               "pass_a": {
-                "count": 1569,
+                "count": 958,
                 "denominator": 5000,
-                "rate": 0.3138
+                "rate": 0.1916
               },
               "pass_b": {
                 "count": 3177,
@@ -5510,42 +5539,42 @@
             },
             "stable_both": {
               "ci95": {
-                "hi": -0.110345,
-                "lo": -0.234483,
+                "hi": -0.265957,
+                "lo": -0.393617,
                 "replicates": 1000
               },
-              "delta": -0.172414,
-              "n_items": 145,
+              "delta": -0.329787,
+              "n_items": 188,
               "pass_a": {
-                "count": 280,
-                "denominator": 1450,
-                "rate": 0.193103
+                "count": 290,
+                "denominator": 1880,
+                "rate": 0.154255
               },
               "pass_b": {
-                "count": 530,
-                "denominator": 1450,
-                "rate": 0.365517
+                "count": 910,
+                "denominator": 1880,
+                "rate": 0.484043
               },
               "sign": -1,
               "state": "AVAILABLE"
             },
             "unstable_either": {
               "ci95": {
-                "hi": -0.347042,
-                "lo": -0.416901,
+                "hi": -0.475,
+                "lo": -0.550641,
                 "replicates": 1000
               },
-              "delta": -0.382535,
-              "n_items": 355,
+              "delta": -0.5125,
+              "n_items": 312,
               "pass_a": {
-                "count": 1289,
-                "denominator": 3550,
-                "rate": 0.363099
+                "count": 668,
+                "denominator": 3120,
+                "rate": 0.214103
               },
               "pass_b": {
-                "count": 2647,
-                "denominator": 3550,
-                "rate": 0.745634
+                "count": 2267,
+                "denominator": 3120,
+                "rate": 0.726603
               },
               "sign": -1,
               "state": "AVAILABLE"
@@ -5554,7 +5583,7 @@
           "instability": {
             "a": {
               "max_u": 0.5,
-              "mean_u": 0.1302
+              "mean_u": 0.082
             },
             "b": {
               "max_u": 0.5,
@@ -5591,23 +5620,23 @@
                   }
                 },
                 "t_share": {
-                  "mean": 0.779091,
-                  "p2_5": 0.741276,
-                  "p97_5": 0.811206,
+                  "mean": 0.617153,
+                  "p2_5": 0.58221,
+                  "p97_5": 0.650694,
                   "percentile_of_observed": 1.0
                 },
                 "t_shrink": {
-                  "mean": -0.127312,
-                  "p2_5": -0.152859,
-                  "p97_5": -0.101217,
-                  "p_value_one_sided_large": 0.959041,
-                  "p_value_one_sided_small": 0.041958
+                  "mean": -0.071173,
+                  "p2_5": -0.093768,
+                  "p97_5": -0.047911,
+                  "p_value_one_sided_large": 1.0,
+                  "p_value_one_sided_small": 0.000999
                 }
               },
               "observed": {
                 "ruling": "SURVIVES",
-                "t_share": 0.844527,
-                "t_shrink": -0.149186
+                "t_share": 0.720595,
+                "t_shrink": -0.114013
               },
               "replicates": 1000,
               "replicates_effective": 1000,
@@ -5633,9 +5662,9 @@
                   4
                 ],
                 "n_stable": {
-                  "count": 213,
+                  "count": 252,
                   "denominator": 500,
-                  "rate": 0.426
+                  "rate": 0.504
                 },
                 "stable_sign": -1
               },
@@ -5652,14 +5681,14 @@
               },
               "n_splits": 252,
               "share_unstable_over_splits": {
-                "max": 0.761446,
-                "mean": 0.709831,
-                "min": 0.649626
+                "max": 0.623789,
+                "mean": 0.569185,
+                "min": 0.50598
               },
               "stable_both_size_over_splits": {
-                "max": 226,
-                "mean": 209.035714,
-                "min": 193
+                "max": 275,
+                "mean": 254.400794,
+                "min": 239
               },
               "state": "AVAILABLE",
               "survived": {
@@ -5679,16 +5708,16 @@
             ],
             "item_set": "all_aligned",
             "low_k": false,
-            "max": 0.018,
+            "max": 0.0216,
             "n_splits": {
               "count": 252,
               "denominator": 252,
               "rate": 1.0
             },
             "note": "a draw-replicate band in absolute score units over the stated item set; not an item-sampling interval (the bootstrap CI carries that)",
-            "p95": 0.0124,
+            "p95": 0.0168,
             "per_system_max": {
-              "a": 0.0124,
+              "a": 0.0216,
               "b": 0.018
             },
             "statistic": "p95 of |self-gap| over all enumerated complementary half-splits, both systems pooled"
@@ -5696,37 +5725,37 @@
           "note": "A ruling is a verdict on the measurement: SIGN-INVERTS never means the other model wins, the stable-only gap is one view and not a correction, and unstable items are not defective.",
           "partition": {
             "stable_both": {
-              "count": 145,
+              "count": 188,
               "denominator": 500,
-              "rate": 0.29
+              "rate": 0.376
             },
             "unstable_a_only": {
-              "count": 174,
+              "count": 131,
               "denominator": 500,
-              "rate": 0.348
+              "rate": 0.262
             },
             "unstable_b_only": {
-              "count": 97,
+              "count": 138,
               "denominator": 500,
-              "rate": 0.194
+              "rate": 0.276
             },
             "unstable_both": {
-              "count": 84,
+              "count": 43,
               "denominator": 500,
-              "rate": 0.168
+              "rate": 0.086
             },
             "unstable_either": {
-              "count": 355,
+              "count": 312,
               "denominator": 500,
-              "rate": 0.71
+              "rate": 0.624
             }
           },
           "rfc_differentiation": {
             "citation": "retry-free coverage (arXiv 2606.00920): an item counts as covered iff all k draws are correct; compounded with correctness by definition, unlike the symmetric instability rate u_i",
             "coverage_a": {
-              "count": 32,
+              "count": 31,
               "denominator": 500,
-              "rate": 0.064
+              "rate": 0.062
             },
             "coverage_b": {
               "count": 216,
@@ -5734,37 +5763,37 @@
               "rate": 0.432
             },
             "excluded_intersection": {
-              "count": 355,
+              "count": 312,
               "denominator": 500,
-              "rate": 0.71
+              "rate": 0.624
             },
             "excluded_union": {
-              "count": 472,
+              "count": 471,
               "denominator": 500,
-              "rate": 0.944
+              "rate": 0.942
             },
-            "jaccard_excluded": 0.752119,
+            "jaccard_excluded": 0.66242,
             "rfc_kept": {
-              "count": 28,
+              "count": 29,
               "denominator": 500,
-              "rate": 0.056
+              "rate": 0.058
             },
             "ruling_under_rfc": {
-              "delta": -0.368,
+              "delta": -0.37,
               "reason": null,
               "ruling": "SURVIVES",
               "sign": -1
             },
             "rulings_differ": false,
             "stable_but_always_wrong": {
-              "count": 117,
+              "count": 159,
               "denominator": 500,
-              "rate": 0.234
+              "rate": 0.318
             },
             "ui_kept": {
-              "count": 145,
+              "count": 188,
               "denominator": 500,
-              "rate": 0.29
+              "rate": 0.376
             }
           },
           "ruling": {
@@ -5775,10 +5804,10 @@
             "stable_tie": false
           },
           "share_unstable": {
-            "carried_draw_delta": -1358,
+            "carried_draw_delta": -1599,
             "opposing_partition_signs": false,
-            "share": 0.844527,
-            "total_draw_delta": -1608
+            "share": 0.720595,
+            "total_draw_delta": -2219
           },
           "strata": {
             "by": null,
@@ -5816,19 +5845,19 @@
             "low_k": false,
             "score_resolution": 0.002,
             "t": 2.26216,
-            "value": 0.010886
+            "value": 0.013351
           },
-          "range_a": 0.036,
+          "range_a": 0.046,
           "range_b": 0.032,
-          "sd_a": 0.010218,
+          "sd_a": 0.014871,
           "sd_b": 0.011276
         },
         "pooled": {
-          "delta_pool": -0.3216,
+          "delta_pool": -0.4438,
           "pass_a": {
-            "count": 1569,
+            "count": 958,
             "denominator": 5000,
-            "rate": 0.3138
+            "rate": 0.1916
           },
           "pass_b": {
             "count": 3177,
@@ -5838,7 +5867,7 @@
           "pooled_sign": -1,
           "pooled_tie": false
         },
-        "ruling_id": "LIMEN-onr1-PAIR-0011",
+        "ruling_id": "LIMEN-onr2-PAIR-0011",
         "scope_key": {
           "model_a": "nano-agent-agentica-org_DeepSWE-Preview",
           "model_b": "nano-agent-mistral_devstral-2512",
@@ -5869,7 +5898,7 @@
       },
       {
         "confounded_by_version_change": false,
-        "content_hash": "sha256:800067de07d3d318895d0e82e8ffed9812ede9ad37bf44f93fa6d5e26c4da925",
+        "content_hash": "sha256:a86d5601f2591757eabb106b035338ad6cc13fa901564eb28fed29036d6325c0",
         "drift_ref": {
           "model_a": "UNAVAILABLE",
           "model_b": "UNAVAILABLE"
@@ -5887,51 +5916,52 @@
             "ids": [
               "astropy__astropy-12907",
               "astropy__astropy-13453",
+              "astropy__astropy-14508",
+              "astropy__astropy-14539",
+              "django__django-10880",
               "django__django-11299",
-              "django__django-11749",
-              "django__django-12039",
+              "django__django-11555",
+              "django__django-12741",
+              "django__django-12858",
+              "django__django-13012",
+              "django__django-13023",
+              "django__django-13028",
               "django__django-13128",
               "django__django-14007",
               "django__django-14311",
-              "django__django-14434",
-              "django__django-15103",
+              "django__django-14580",
+              "django__django-14915",
               "django__django-15161",
+              "django__django-15278",
               "django__django-15382",
-              "django__django-15561",
-              "django__django-17087",
-              "django__django-7530",
-              "matplotlib__matplotlib-14623",
-              "psf__requests-1142",
-              "pydata__xarray-3095",
-              "pydata__xarray-3993",
-              "pytest-dev__pytest-7521",
-              "sphinx-doc__sphinx-8459",
-              "sympy__sympy-13757",
-              "sympy__sympy-15345",
-              "sympy__sympy-18189"
+              "django__django-15572",
+              "django__django-16082",
+              "django__django-16136",
+              "django__django-16899",
+              "django__django-16901"
             ],
             "n_items": {
-              "count": 24,
-              "denominator": 145,
-              "rate": 0.165517
+              "count": 56,
+              "denominator": 182,
+              "rate": 0.307692
             },
             "state": "WITNESS",
             "terminal_ruling": "FALLS-INTO-NOISE",
-            "truncated": false
+            "truncated": true
           },
           "gaps": {
             "all": {
               "ci95": {
-                "hi": -0.2944,
-                "lo": -0.3546,
+                "hi": -0.41,
+                "lo": -0.4842,
                 "replicates": 1000
               },
-              "delta": -0.3244,
+              "delta": -0.4466,
               "n_items": 500,
               "pass_a": {
-                "count": 1569,
+                "count": 958,
                 "denominator": 5000,
-                "rate": 0.3138
+                "rate": 0.1916
               },
               "pass_b": {
                 "count": 3191,
@@ -5943,42 +5973,42 @@
             },
             "stable_both": {
               "ci95": {
-                "hi": -0.117241,
-                "lo": -0.248276,
+                "hi": -0.247253,
+                "lo": -0.39011,
                 "replicates": 1000
               },
-              "delta": -0.17931,
-              "n_items": 145,
+              "delta": -0.318681,
+              "n_items": 182,
               "pass_a": {
-                "count": 280,
-                "denominator": 1450,
-                "rate": 0.193103
+                "count": 290,
+                "denominator": 1820,
+                "rate": 0.159341
               },
               "pass_b": {
-                "count": 540,
-                "denominator": 1450,
-                "rate": 0.372414
+                "count": 870,
+                "denominator": 1820,
+                "rate": 0.478022
               },
               "sign": -1,
               "state": "AVAILABLE"
             },
             "unstable_either": {
               "ci95": {
-                "hi": -0.352113,
-                "lo": -0.418028,
+                "hi": -0.478931,
+                "lo": -0.558805,
                 "replicates": 1000
               },
-              "delta": -0.383662,
-              "n_items": 355,
+              "delta": -0.519811,
+              "n_items": 318,
               "pass_a": {
-                "count": 1289,
-                "denominator": 3550,
-                "rate": 0.363099
+                "count": 668,
+                "denominator": 3180,
+                "rate": 0.210063
               },
               "pass_b": {
-                "count": 2651,
-                "denominator": 3550,
-                "rate": 0.746761
+                "count": 2321,
+                "denominator": 3180,
+                "rate": 0.729874
               },
               "sign": -1,
               "state": "AVAILABLE"
@@ -5987,7 +6017,7 @@
           "instability": {
             "a": {
               "max_u": 0.5,
-              "mean_u": 0.1302
+              "mean_u": 0.082
             },
             "b": {
               "max_u": 0.5,
@@ -6024,23 +6054,23 @@
                   }
                 },
                 "t_share": {
-                  "mean": 0.770026,
-                  "p2_5": 0.736034,
-                  "p97_5": 0.803319,
+                  "mean": 0.630349,
+                  "p2_5": 0.59375,
+                  "p97_5": 0.664855,
                   "percentile_of_observed": 1.0
                 },
                 "t_shrink": {
-                  "mean": -0.120514,
-                  "p2_5": -0.147022,
-                  "p97_5": -0.09517,
-                  "p_value_one_sided_large": 0.967033,
-                  "p_value_one_sided_small": 0.033966
+                  "mean": -0.076435,
+                  "p2_5": -0.1004,
+                  "p97_5": -0.05253,
+                  "p_value_one_sided_large": 1.0,
+                  "p_value_one_sided_small": 0.000999
                 }
               },
               "observed": {
                 "ruling": "SURVIVES",
-                "t_share": 0.839704,
-                "t_shrink": -0.14509
+                "t_share": 0.74026,
+                "t_shrink": -0.127919
               },
               "replicates": 1000,
               "replicates_effective": 1000,
@@ -6066,9 +6096,9 @@
                   4
                 ],
                 "n_stable": {
-                  "count": 220,
+                  "count": 256,
                   "denominator": 500,
-                  "rate": 0.44
+                  "rate": 0.512
                 },
                 "stable_sign": -1
               },
@@ -6085,14 +6115,14 @@
               },
               "n_splits": 252,
               "share_unstable_over_splits": {
-                "max": 0.744499,
-                "mean": 0.699673,
-                "min": 0.647428
+                "max": 0.644909,
+                "mean": 0.58085,
+                "min": 0.523288
               },
               "stable_both_size_over_splits": {
-                "max": 225,
-                "mean": 209.97619,
-                "min": 197
+                "max": 268,
+                "mean": 250.662698,
+                "min": 232
               },
               "state": "AVAILABLE",
               "survived": {
@@ -6119,9 +6149,9 @@
               "rate": 1.0
             },
             "note": "a draw-replicate band in absolute score units over the stated item set; not an item-sampling interval (the bootstrap CI carries that)",
-            "p95": 0.0172,
+            "p95": 0.0188,
             "per_system_max": {
-              "a": 0.0124,
+              "a": 0.0216,
               "b": 0.0244
             },
             "statistic": "p95 of |self-gap| over all enumerated complementary half-splits, both systems pooled"
@@ -6129,37 +6159,37 @@
           "note": "A ruling is a verdict on the measurement: SIGN-INVERTS never means the other model wins, the stable-only gap is one view and not a correction, and unstable items are not defective.",
           "partition": {
             "stable_both": {
-              "count": 145,
+              "count": 182,
               "denominator": 500,
-              "rate": 0.29
+              "rate": 0.364
             },
             "unstable_a_only": {
-              "count": 165,
+              "count": 128,
               "denominator": 500,
-              "rate": 0.33
+              "rate": 0.256
             },
             "unstable_b_only": {
-              "count": 97,
+              "count": 144,
               "denominator": 500,
-              "rate": 0.194
+              "rate": 0.288
             },
             "unstable_both": {
-              "count": 93,
+              "count": 46,
               "denominator": 500,
-              "rate": 0.186
+              "rate": 0.092
             },
             "unstable_either": {
-              "count": 355,
+              "count": 318,
               "denominator": 500,
-              "rate": 0.71
+              "rate": 0.636
             }
           },
           "rfc_differentiation": {
             "citation": "retry-free coverage (arXiv 2606.00920): an item counts as covered iff all k draws are correct; compounded with correctness by definition, unlike the symmetric instability rate u_i",
             "coverage_a": {
-              "count": 32,
+              "count": 31,
               "denominator": 500,
-              "rate": 0.064
+              "rate": 0.062
             },
             "coverage_b": {
               "count": 210,
@@ -6167,37 +6197,37 @@
               "rate": 0.42
             },
             "excluded_intersection": {
-              "count": 355,
+              "count": 318,
               "denominator": 500,
-              "rate": 0.71
+              "rate": 0.636
             },
             "excluded_union": {
-              "count": 472,
+              "count": 471,
               "denominator": 500,
-              "rate": 0.944
+              "rate": 0.942
             },
-            "jaccard_excluded": 0.752119,
+            "jaccard_excluded": 0.675159,
             "rfc_kept": {
-              "count": 28,
+              "count": 29,
               "denominator": 500,
-              "rate": 0.056
+              "rate": 0.058
             },
             "ruling_under_rfc": {
-              "delta": -0.356,
+              "delta": -0.358,
               "reason": null,
               "ruling": "SURVIVES",
               "sign": -1
             },
             "rulings_differ": false,
             "stable_but_always_wrong": {
-              "count": 117,
+              "count": 153,
               "denominator": 500,
-              "rate": 0.234
+              "rate": 0.306
             },
             "ui_kept": {
-              "count": 145,
+              "count": 182,
               "denominator": 500,
-              "rate": 0.29
+              "rate": 0.364
             }
           },
           "ruling": {
@@ -6208,10 +6238,10 @@
             "stable_tie": false
           },
           "share_unstable": {
-            "carried_draw_delta": -1362,
+            "carried_draw_delta": -1653,
             "opposing_partition_signs": false,
-            "share": 0.839704,
-            "total_draw_delta": -1622
+            "share": 0.74026,
+            "total_draw_delta": -2233
           },
           "strata": {
             "by": null,
@@ -6249,19 +6279,19 @@
             "low_k": false,
             "score_resolution": 0.002,
             "t": 2.26216,
-            "value": 0.013837
+            "value": 0.015849
           },
-          "range_a": 0.036,
+          "range_a": 0.046,
           "range_b": 0.06,
-          "sd_a": 0.010218,
+          "sd_a": 0.014871,
           "sd_b": 0.016424
         },
         "pooled": {
-          "delta_pool": -0.3244,
+          "delta_pool": -0.4466,
           "pass_a": {
-            "count": 1569,
+            "count": 958,
             "denominator": 5000,
-            "rate": 0.3138
+            "rate": 0.1916
           },
           "pass_b": {
             "count": 3191,
@@ -6271,7 +6301,7 @@
           "pooled_sign": -1,
           "pooled_tie": false
         },
-        "ruling_id": "LIMEN-onr1-PAIR-0012",
+        "ruling_id": "LIMEN-onr2-PAIR-0012",
         "scope_key": {
           "model_a": "nano-agent-agentica-org_DeepSWE-Preview",
           "model_b": "nano-agent-mistral_devstral-2512__temp0",
@@ -6302,7 +6332,7 @@
       },
       {
         "confounded_by_version_change": false,
-        "content_hash": "sha256:c8b7ac129bc0bc990ddccc2041b17f7ec96e0ac22f2fe2bad6db99d9f52b52e6",
+        "content_hash": "sha256:04af48269491d6c72ac7af2402c3c1a0eb7ea4cb48f1d0f7bcaef735644aba18",
         "drift_ref": {
           "model_a": "UNAVAILABLE",
           "model_b": "UNAVAILABLE"
@@ -6356,8 +6386,8 @@
           "gaps": {
             "all": {
               "ci95": {
-                "hi": -0.3986,
-                "lo": -0.4644,
+                "hi": -0.3982,
+                "lo": -0.465,
                 "replicates": 1000
               },
               "delta": -0.4318,
@@ -6378,7 +6408,7 @@
             "stable_both": {
               "ci95": {
                 "hi": -0.252809,
-                "lo": -0.393258,
+                "lo": -0.38764,
                 "replicates": 1000
               },
               "delta": -0.320225,
@@ -6398,8 +6428,8 @@
             },
             "unstable_either": {
               "ci95": {
-                "hi": -0.457453,
-                "lo": -0.528261,
+                "hi": -0.455901,
+                "lo": -0.527019,
                 "replicates": 1000
               },
               "delta": -0.493478,
@@ -6458,15 +6488,15 @@
                   }
                 },
                 "t_share": {
-                  "mean": 0.629095,
-                  "p2_5": 0.592781,
-                  "p97_5": 0.663394,
+                  "mean": 0.628077,
+                  "p2_5": 0.593957,
+                  "p97_5": 0.664022,
                   "percentile_of_observed": 1.0
                 },
                 "t_shrink": {
-                  "mean": -0.065745,
-                  "p2_5": -0.088862,
-                  "p97_5": -0.042272,
+                  "mean": -0.065064,
+                  "p2_5": -0.090654,
+                  "p97_5": -0.042013,
                   "p_value_one_sided_large": 1.0,
                   "p_value_one_sided_small": 0.000999
                 }
@@ -6705,7 +6735,7 @@
           "pooled_sign": -1,
           "pooled_tie": false
         },
-        "ruling_id": "LIMEN-onr1-PAIR-0013",
+        "ruling_id": "LIMEN-onr2-PAIR-0013",
         "scope_key": {
           "model_a": "nano-agent-agentica-org_DeepSWE-Preview__temp0",
           "model_b": "nano-agent-mistral_devstral-2512",
@@ -6736,7 +6766,7 @@
       },
       {
         "confounded_by_version_change": false,
-        "content_hash": "sha256:59ae73a6ea486a224a5dcd12dcf90a3be7b0ceac47cd978b5092cd5e96f92e25",
+        "content_hash": "sha256:7c5aa98db2815af1105f108de00add27aa535d41e54ed3aa7649c31da1e55ff9",
         "drift_ref": {
           "model_a": "UNAVAILABLE",
           "model_b": "UNAVAILABLE"
@@ -6790,8 +6820,8 @@
           "gaps": {
             "all": {
               "ci95": {
-                "hi": -0.4,
-                "lo": -0.471,
+                "hi": -0.4028,
+                "lo": -0.4684,
                 "replicates": 1000
               },
               "delta": -0.4346,
@@ -6811,8 +6841,8 @@
             },
             "stable_both": {
               "ci95": {
-                "hi": -0.25,
-                "lo": -0.383721,
+                "hi": -0.255814,
+                "lo": -0.389535,
                 "replicates": 1000
               },
               "delta": -0.319767,
@@ -6832,8 +6862,8 @@
             },
             "unstable_either": {
               "ci95": {
-                "hi": -0.460976,
-                "lo": -0.532012,
+                "hi": -0.459146,
+                "lo": -0.531402,
                 "replicates": 1000
               },
               "delta": -0.494817,
@@ -6892,17 +6922,17 @@
                   }
                 },
                 "t_share": {
-                  "mean": 0.638111,
-                  "p2_5": 0.6011,
-                  "p97_5": 0.672285,
+                  "mean": 0.637258,
+                  "p2_5": 0.600184,
+                  "p97_5": 0.671832,
                   "percentile_of_observed": 1.0
                 },
                 "t_shrink": {
-                  "mean": -0.067934,
-                  "p2_5": -0.09275,
-                  "p97_5": -0.043495,
-                  "p_value_one_sided_large": 0.999001,
-                  "p_value_one_sided_small": 0.001998
+                  "mean": -0.06735,
+                  "p2_5": -0.092777,
+                  "p97_5": -0.042091,
+                  "p_value_one_sided_large": 1.0,
+                  "p_value_one_sided_small": 0.000999
                 }
               },
               "observed": {
@@ -7139,7 +7169,7 @@
           "pooled_sign": -1,
           "pooled_tie": false
         },
-        "ruling_id": "LIMEN-onr1-PAIR-0014",
+        "ruling_id": "LIMEN-onr2-PAIR-0014",
         "scope_key": {
           "model_a": "nano-agent-agentica-org_DeepSWE-Preview__temp0",
           "model_b": "nano-agent-mistral_devstral-2512__temp0",
@@ -7170,7 +7200,7 @@
       },
       {
         "confounded_by_version_change": false,
-        "content_hash": "sha256:c30f436edb415c92d1f25c6cfcc7c1e68adb0d960b2aee2e0d0841da035d2b63",
+        "content_hash": "sha256:f2c18da2d8a1aecc7110eb1d52e4cd0363e7d780b68fe975cf70ee32e97cd154",
         "drift_ref": {
           "model_a": "UNAVAILABLE",
           "model_b": "UNAVAILABLE"
@@ -7213,8 +7243,8 @@
           "gaps": {
             "all": {
               "ci95": {
-                "hi": 0.0122,
-                "lo": -0.0172,
+                "hi": 0.0116,
+                "lo": -0.0166,
                 "replicates": 1000
               },
               "delta": -0.0028,
@@ -7255,8 +7285,8 @@
             },
             "unstable_either": {
               "ci95": {
-                "hi": 0.02265,
-                "lo": -0.038034,
+                "hi": 0.02735,
+                "lo": -0.037179,
                 "replicates": 1000
               },
               "delta": -0.005983,
@@ -7294,14 +7324,14 @@
               "null": {
                 "ruling_frequencies": {
                   "FALLS-INTO-NOISE": {
-                    "count": 979,
+                    "count": 974,
                     "denominator": 1000,
-                    "rate": 0.979
+                    "rate": 0.974
                   },
                   "SIGN-INVERTS": {
-                    "count": 6,
+                    "count": 4,
                     "denominator": 1000,
-                    "rate": 0.006
+                    "rate": 0.004
                   },
                   "SURVIVES": {
                     "count": 0,
@@ -7309,23 +7339,23 @@
                     "rate": 0.0
                   },
                   "UNAVAILABLE": {
-                    "count": 15,
+                    "count": 22,
                     "denominator": 1000,
-                    "rate": 0.015
+                    "rate": 0.022
                   }
                 },
                 "t_share": {
-                  "mean": 0.999546,
+                  "mean": 0.987476,
                   "p2_5": 1.0,
                   "p97_5": 1.0,
-                  "percentile_of_observed": 0.993909
+                  "percentile_of_observed": 0.99591
                 },
                 "t_shrink": {
-                  "mean": -0.00457,
-                  "p2_5": -0.0128,
+                  "mean": -0.004379,
+                  "p2_5": -0.0126,
                   "p97_5": -0.0002,
-                  "p_value_one_sided_large": 0.371197,
-                  "p_value_one_sided_small": 0.650101
+                  "p_value_one_sided_large": 0.40858,
+                  "p_value_one_sided_small": 0.61287
                 }
               },
               "observed": {
@@ -7334,8 +7364,8 @@
                 "t_shrink": -0.0028
               },
               "replicates": 1000,
-              "replicates_effective": 985,
-              "replicates_pooled_tie": 15,
+              "replicates_effective": 978,
+              "replicates_pooled_tie": 22,
               "seed_procedure": "sha256(rulings_version|task|model_a|model_b|audit-selection-null|[stratum]|replicate_index)",
               "state": "AVAILABLE"
             },
@@ -7562,7 +7592,7 @@
           "pooled_sign": -1,
           "pooled_tie": false
         },
-        "ruling_id": "LIMEN-onr1-PAIR-0015",
+        "ruling_id": "LIMEN-onr2-PAIR-0015",
         "scope_key": {
           "model_a": "nano-agent-mistral_devstral-2512",
           "model_b": "nano-agent-mistral_devstral-2512__temp0",
@@ -7594,16 +7624,16 @@
     ],
     "task": [
       {
-        "content_hash": "sha256:afdfa015253aa90dd0cfdbc640e87fec0b47055cd6c9a390f45e81ef9ceeb854",
+        "content_hash": "sha256:d821dad33bf22cd07866034154b3f2d9b9db598f74b85993a32299a63e411c90",
         "differentiation": {
           "interpretation": "If the u_i and retry-free-coverage exclusions never disagree on any pair, the u_i partition re-labels retry-free coverage on this archive and the audit's contribution is packaging; the pairs where they disagree, driven by stable-but-always-wrong items, are where the symmetric definition earns its keep.",
-          "jaccard_max": 0.752119,
+          "jaccard_max": 0.733542,
           "jaccard_min": 0.383984,
           "n_pairs": 15,
           "pairs_rulings_differ": {
-            "count": 6,
+            "count": 5,
             "denominator": 15,
-            "rate": 0.4
+            "rate": 0.333333
           },
           "stable_but_always_wrong_max": {
             "count": 300,
@@ -7643,18 +7673,18 @@
             "nano-agent-mistral_devstral-2512__temp0": 0
           },
           "cell_pooled_mixed": {
-            "count": 1113,
+            "count": 1029,
             "denominator": 3000,
-            "rate": 0.371
+            "rate": 0.343
           },
           "item_union_mixed": {
-            "count": 405,
+            "count": 380,
             "denominator": 500,
-            "rate": 0.81
+            "rate": 0.76
           },
           "n_items_aligned": 500
         },
-        "ruling_id": "LIMEN-onr1-TASK-0001",
+        "ruling_id": "LIMEN-onr2-TASK-0001",
         "scope_key": {
           "task": "swebench_verified"
         },
@@ -7665,29 +7695,29 @@
               "low_k": false,
               "null": {
                 "t_flip": {
-                  "mean": 2.901,
-                  "p2_5": 0.0,
-                  "p97_5": 6.0,
-                  "p_value_one_sided_large": 0.579421,
-                  "p_value_one_sided_small": 0.688312
+                  "mean": 5.177,
+                  "p2_5": 1.0,
+                  "p97_5": 10.0,
+                  "p_value_one_sided_large": 0.963037,
+                  "p_value_one_sided_small": 0.111888
                 },
                 "t_gap": {
-                  "mean": -0.165109,
-                  "p2_5": -0.182777,
-                  "p97_5": -0.146817,
-                  "p_value_one_sided_large": 0.962038
+                  "mean": -0.089802,
+                  "p2_5": -0.104452,
+                  "p97_5": -0.074653,
+                  "p_value_one_sided_large": 0.987013
                 },
                 "t_tau": {
-                  "mean": 0.781908,
+                  "mean": 0.731045,
                   "p2_5": 0.730297,
-                  "p97_5": 0.856349,
-                  "percentile_of_observed": 0.57
+                  "p97_5": 0.755929,
+                  "percentile_of_observed": 0.961
                 }
               },
               "observed": {
-                "n_stable": 95,
-                "t_flip": 3,
-                "t_gap": -0.18127,
+                "n_stable": 120,
+                "t_flip": 2,
+                "t_gap": -0.106653,
                 "t_tau": 0.730297
               },
               "replicates": 1000,
@@ -7707,9 +7737,9 @@
                   4
                 ],
                 "n_stable": {
-                  "count": 120,
+                  "count": 151,
                   "denominator": 500,
-                  "rate": 0.24
+                  "rate": 0.302
                 },
                 "rank_positions": [
                   5,
@@ -7733,44 +7763,44 @@
               "sign_survival": [
                 {
                   "indeterminate": {
-                    "count": 47,
+                    "count": 35,
                     "denominator": 252,
-                    "rate": 0.186508
+                    "rate": 0.138889
                   },
                   "model_a": "nano-agent-Qwen_Qwen3-32B",
                   "model_b": "nano-agent-Qwen_Qwen3-32B-temp0",
                   "survived": {
-                    "count": 95,
+                    "count": 72,
                     "denominator": 252,
-                    "rate": 0.376984
+                    "rate": 0.285714
                   }
                 },
                 {
                   "indeterminate": {
-                    "count": 0,
+                    "count": 4,
                     "denominator": 252,
-                    "rate": 0.0
+                    "rate": 0.015873
                   },
                   "model_a": "nano-agent-Qwen_Qwen3-32B",
                   "model_b": "nano-agent-agentica-org_DeepSWE-Preview",
                   "survived": {
-                    "count": 252,
+                    "count": 248,
                     "denominator": 252,
-                    "rate": 1.0
+                    "rate": 0.984127
                   }
                 },
                 {
                   "indeterminate": {
-                    "count": 38,
+                    "count": 23,
                     "denominator": 252,
-                    "rate": 0.150794
+                    "rate": 0.09127
                   },
                   "model_a": "nano-agent-Qwen_Qwen3-32B",
                   "model_b": "nano-agent-agentica-org_DeepSWE-Preview__temp0",
                   "survived": {
-                    "count": 157,
+                    "count": 160,
                     "denominator": 252,
-                    "rate": 0.623016
+                    "rate": 0.634921
                   }
                 },
                 {
@@ -7803,30 +7833,30 @@
                 },
                 {
                   "indeterminate": {
-                    "count": 0,
+                    "count": 5,
                     "denominator": 252,
-                    "rate": 0.0
+                    "rate": 0.019841
                   },
                   "model_a": "nano-agent-Qwen_Qwen3-32B-temp0",
                   "model_b": "nano-agent-agentica-org_DeepSWE-Preview",
                   "survived": {
-                    "count": 251,
+                    "count": 247,
                     "denominator": 252,
-                    "rate": 0.996032
+                    "rate": 0.980159
                   }
                 },
                 {
                   "indeterminate": {
-                    "count": 40,
+                    "count": 30,
                     "denominator": 252,
-                    "rate": 0.15873
+                    "rate": 0.119048
                   },
                   "model_a": "nano-agent-Qwen_Qwen3-32B-temp0",
                   "model_b": "nano-agent-agentica-org_DeepSWE-Preview__temp0",
                   "survived": {
-                    "count": 157,
+                    "count": 131,
                     "denominator": 252,
-                    "rate": 0.623016
+                    "rate": 0.519841
                   }
                 },
                 {
@@ -7859,16 +7889,16 @@
                 },
                 {
                   "indeterminate": {
-                    "count": 2,
+                    "count": 8,
                     "denominator": 252,
-                    "rate": 0.007937
+                    "rate": 0.031746
                   },
                   "model_a": "nano-agent-agentica-org_DeepSWE-Preview",
                   "model_b": "nano-agent-agentica-org_DeepSWE-Preview__temp0",
                   "survived": {
-                    "count": 250,
+                    "count": 9,
                     "denominator": 252,
-                    "rate": 0.992063
+                    "rate": 0.035714
                   }
                 },
                 {
@@ -7929,29 +7959,29 @@
                 },
                 {
                   "indeterminate": {
-                    "count": 15,
+                    "count": 21,
                     "denominator": 252,
-                    "rate": 0.059524
+                    "rate": 0.083333
                   },
                   "model_a": "nano-agent-mistral_devstral-2512",
                   "model_b": "nano-agent-mistral_devstral-2512__temp0",
                   "survived": {
-                    "count": 145,
+                    "count": 112,
                     "denominator": 252,
-                    "rate": 0.575397
+                    "rate": 0.444444
                   }
                 }
               ],
               "stable_set_size_over_splits": {
-                "max": 141,
-                "mean": 127.579365,
-                "min": 117
+                "max": 170,
+                "mean": 158.563492,
+                "min": 146
               },
               "state": "AVAILABLE",
               "tau_over_splits": {
                 "max": 1.0,
-                "mean": 0.800971,
-                "min": 0.414039,
+                "mean": 0.662817,
+                "min": 0.333333,
                 "n_undefined": 0
               },
               "thinned": false
@@ -7959,9 +7989,9 @@
           },
           "naive": {
             "n_stable": {
-              "count": 95,
+              "count": 120,
               "denominator": 500,
-              "rate": 0.19
+              "rate": 0.24
             },
             "pair_sign_survives": [
               {
@@ -8058,19 +8088,19 @@
                 }
               },
               {
-                "model": "nano-agent-agentica-org_DeepSWE-Preview",
-                "passes": {
-                  "count": 1569,
-                  "denominator": 5000,
-                  "rate": 0.3138
-                }
-              },
-              {
                 "model": "nano-agent-agentica-org_DeepSWE-Preview__temp0",
                 "passes": {
                   "count": 1018,
                   "denominator": 5000,
                   "rate": 0.2036
+                }
+              },
+              {
+                "model": "nano-agent-agentica-org_DeepSWE-Preview",
+                "passes": {
+                  "count": 958,
+                  "denominator": 5000,
+                  "rate": 0.1916
                 }
               },
               {
@@ -8094,49 +8124,49 @@
               {
                 "model": "nano-agent-mistral_devstral-2512",
                 "passes": {
-                  "count": 180,
-                  "denominator": 950,
-                  "rate": 0.189474
+                  "count": 390,
+                  "denominator": 1200,
+                  "rate": 0.325
                 }
               },
               {
                 "model": "nano-agent-mistral_devstral-2512__temp0",
                 "passes": {
-                  "count": 180,
-                  "denominator": 950,
-                  "rate": 0.189474
+                  "count": 390,
+                  "denominator": 1200,
+                  "rate": 0.325
                 }
               },
               {
                 "model": "nano-agent-Qwen_Qwen3-32B",
                 "passes": {
-                  "count": 40,
-                  "denominator": 950,
-                  "rate": 0.042105
+                  "count": 60,
+                  "denominator": 1200,
+                  "rate": 0.05
                 }
               },
               {
                 "model": "nano-agent-Qwen_Qwen3-32B-temp0",
                 "passes": {
-                  "count": 40,
-                  "denominator": 950,
-                  "rate": 0.042105
+                  "count": 60,
+                  "denominator": 1200,
+                  "rate": 0.05
                 }
               },
               {
                 "model": "nano-agent-agentica-org_DeepSWE-Preview",
                 "passes": {
-                  "count": 40,
-                  "denominator": 950,
-                  "rate": 0.042105
+                  "count": 60,
+                  "denominator": 1200,
+                  "rate": 0.05
                 }
               },
               {
                 "model": "nano-agent-agentica-org_DeepSWE-Preview__temp0",
                 "passes": {
-                  "count": 40,
-                  "denominator": 950,
-                  "rate": 0.042105
+                  "count": 60,
+                  "denominator": 1200,
+                  "rate": 0.05
                 }
               }
             ],
@@ -8163,9 +8193,9 @@
               "rate": 0.712
             },
             "nano-agent-agentica-org_DeepSWE-Preview": {
-              "count": 242,
+              "count": 326,
               "denominator": 500,
-              "rate": 0.484
+              "rate": 0.652
             },
             "nano-agent-agentica-org_DeepSWE-Preview__temp0": {
               "count": 310,
@@ -8190,8 +8220,8 @@
           "low_draw_levels": true,
           "low_k_note": "the draw facet has fewer than 20 levels: the draw and residual components rest on df_draw = k-1 and are wide by construction; this section is a subordinate diagnostic and never a headline (LMN-VAR-003)",
           "model_facet": {
-            "between_model_sd": 0.226546,
-            "between_model_variance": 0.051323,
+            "between_model_sd": 0.236074,
+            "between_model_variance": 0.055731,
             "kind": "descriptive",
             "n_models": 6,
             "note": "the models are fixed choices, not a sample from a model universe; between_model_variance describes this panel's pooled scores; it is not a variance component and never a quality ranking (LMN-VAR-005)"
@@ -8201,7 +8231,7 @@
             {
               "components": {
                 "draw": {
-                  "boot_share_truncated": 0.239,
+                  "boot_share_truncated": 0.263,
                   "ci95": {
                     "hi": 0.000227,
                     "lo": 0.0
@@ -8213,8 +8243,8 @@
                 "item": {
                   "boot_share_truncated": 0.0,
                   "ci95": {
-                    "hi": 0.095522,
-                    "lo": 0.066395
+                    "hi": 0.096735,
+                    "lo": 0.067112
                   },
                   "estimate": 0.081605,
                   "raw": 0.081605,
@@ -8223,8 +8253,8 @@
                 "residual": {
                   "boot_share_truncated": 0.0,
                   "ci95": {
-                    "hi": 0.063949,
-                    "lo": 0.047392
+                    "hi": 0.063108,
+                    "lo": 0.047334
                   },
                   "estimate": 0.055589,
                   "raw": 0.055589,
@@ -8252,9 +8282,9 @@
             {
               "components": {
                 "draw": {
-                  "boot_share_truncated": 0.054,
+                  "boot_share_truncated": 0.04,
                   "ci95": {
-                    "hi": 0.000349,
+                    "hi": 0.000352,
                     "lo": 0.0
                   },
                   "estimate": 3e-05,
@@ -8264,8 +8294,8 @@
                 "item": {
                   "boot_share_truncated": 0.0,
                   "ci95": {
-                    "hi": 0.09985,
-                    "lo": 0.067962
+                    "hi": 0.097381,
+                    "lo": 0.066928
                   },
                   "estimate": 0.083416,
                   "raw": 0.083416,
@@ -8274,8 +8304,8 @@
                 "residual": {
                   "boot_share_truncated": 0.0,
                   "ci95": {
-                    "hi": 0.061246,
-                    "lo": 0.045561
+                    "hi": 0.061912,
+                    "lo": 0.045526
                   },
                   "estimate": 0.05357,
                   "raw": 0.05357,
@@ -8303,60 +8333,60 @@
             {
               "components": {
                 "draw": {
-                  "boot_share_truncated": 0.22,
+                  "boot_share_truncated": 0.02,
                   "ci95": {
-                    "hi": 0.000431,
-                    "lo": 0.0
+                    "hi": 0.000546,
+                    "lo": 6e-06
                   },
-                  "estimate": 0.0,
-                  "raw": -9.1e-05,
-                  "truncated": true
+                  "estimate": 9.4e-05,
+                  "raw": 9.4e-05,
+                  "truncated": false
                 },
                 "item": {
                   "boot_share_truncated": 0.0,
                   "ci95": {
-                    "hi": 0.128315,
-                    "lo": 0.106167
+                    "hi": 0.105786,
+                    "lo": 0.075983
                   },
-                  "estimate": 0.118176,
-                  "raw": 0.118176,
+                  "estimate": 0.091628,
+                  "raw": 0.091628,
                   "truncated": false
                 },
                 "residual": {
                   "boot_share_truncated": 0.0,
                   "ci95": {
-                    "hi": 0.107415,
-                    "lo": 0.08756
+                    "hi": 0.071747,
+                    "lo": 0.055527
                   },
-                  "estimate": 0.097491,
-                  "raw": 0.097491,
+                  "estimate": 0.063372,
+                  "raw": 0.063372,
                   "truncated": false
                 }
               },
               "design_effect": {
-                "deff": 5.931619,
-                "n_eff": 842.940165
+                "deff": 6.620848,
+                "n_eff": 755.190231
               },
               "grand_mean": {
-                "count": 1569,
+                "count": 958,
                 "denominator": 5000,
-                "rate": 0.3138
+                "rate": 0.1916
               },
-              "icc_draw": 0.0,
-              "icc_item": 0.547958,
+              "icc_draw": 0.000609,
+              "icc_item": 0.590788,
               "model": "nano-agent-agentica-org_DeepSWE-Preview",
               "shares": {
-                "draw": 0.0,
-                "item": 0.547958,
-                "residual": 0.452042
+                "draw": 0.000609,
+                "item": 0.590788,
+                "residual": 0.408603
               }
             },
             {
               "components": {
                 "draw": {
-                  "boot_share_truncated": 0.175,
+                  "boot_share_truncated": 0.195,
                   "ci95": {
-                    "hi": 0.000328,
+                    "hi": 0.000323,
                     "lo": 0.0
                   },
                   "estimate": 0.0,
@@ -8366,8 +8396,8 @@
                 "item": {
                   "boot_share_truncated": 0.0,
                   "ci95": {
-                    "hi": 0.104384,
-                    "lo": 0.077663
+                    "hi": 0.103527,
+                    "lo": 0.076877
                   },
                   "estimate": 0.091138,
                   "raw": 0.091138,
@@ -8376,8 +8406,8 @@
                 "residual": {
                   "boot_share_truncated": 0.0,
                   "ci95": {
-                    "hi": 0.080035,
-                    "lo": 0.062494
+                    "hi": 0.079698,
+                    "lo": 0.062347
                   },
                   "estimate": 0.071251,
                   "raw": 0.071251,
@@ -8405,9 +8435,9 @@
             {
               "components": {
                 "draw": {
-                  "boot_share_truncated": 0.109,
+                  "boot_share_truncated": 0.085,
                   "ci95": {
-                    "hi": 0.000358,
+                    "hi": 0.000352,
                     "lo": 0.0
                   },
                   "estimate": 0.0,
@@ -8417,8 +8447,8 @@
                 "item": {
                   "boot_share_truncated": 0.0,
                   "ci95": {
-                    "hi": 0.177731,
-                    "lo": 0.154415
+                    "hi": 0.177115,
+                    "lo": 0.152931
                   },
                   "estimate": 0.166346,
                   "raw": 0.166346,
@@ -8427,8 +8457,8 @@
                 "residual": {
                   "boot_share_truncated": 0.0,
                   "ci95": {
-                    "hi": 0.07403,
-                    "lo": 0.057206
+                    "hi": 0.074334,
+                    "lo": 0.057876
                   },
                   "estimate": 0.065671,
                   "raw": 0.065671,
@@ -8456,10 +8486,10 @@
             {
               "components": {
                 "draw": {
-                  "boot_share_truncated": 0.013,
+                  "boot_share_truncated": 0.01,
                   "ci95": {
-                    "hi": 0.000583,
-                    "lo": 2e-05
+                    "hi": 0.000596,
+                    "lo": 1.9e-05
                   },
                   "estimate": 0.000133,
                   "raw": 0.000133,
@@ -8468,8 +8498,8 @@
                 "item": {
                   "boot_share_truncated": 0.0,
                   "ci95": {
-                    "hi": 0.174414,
-                    "lo": 0.149516
+                    "hi": 0.174004,
+                    "lo": 0.149519
                   },
                   "estimate": 0.162787,
                   "raw": 0.162787,
@@ -8478,8 +8508,8 @@
                 "residual": {
                   "boot_share_truncated": 0.0,
                   "ci95": {
-                    "hi": 0.076882,
-                    "lo": 0.059374
+                    "hi": 0.076404,
+                    "lo": 0.059619
                   },
                   "estimate": 0.068334,
                   "raw": 0.068334,
@@ -8514,7 +8544,7 @@
       }
     ]
   },
-  "rulings_version": "onr1",
+  "rulings_version": "onr2",
   "scope": {
     "does_not_show": [
       {

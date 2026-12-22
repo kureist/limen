@@ -5,17 +5,17 @@
     "--out",
     "validation/on_randomness/report",
     "--rulings-version",
-    "onr1",
+    "onr2",
     "--replicates",
     "1000"
   ],
-  "generated_at": "2026-07-30T10:39:47.544848+00:00",
+  "generated_at": "2026-12-22T12:25:02.636130+00:00",
   "inputs": [
     {
       "path": "validation/on_randomness/tables/on_randomness.verdicts.csv.gz",
-      "sha256": "sha256:b9fc92d218290ac786d589d2bb8eacc4739ea2ab8e42b396369dca4af510010f"
+      "sha256": "sha256:2ae776765621fd57c7ee04fd35797aeef77b9948a71a8ad2a727180651dafca3"
     }
   ],
-  "limen_version": "0.2.0",
-  "rulings_version": "onr1"
+  "limen_version": "0.2.1",
+  "rulings_version": "onr2"
 }

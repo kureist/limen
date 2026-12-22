@@ -117,9 +117,10 @@ phi-4 pairs all rule SIGN-STABLE and clear their MDD 4.9 to 5.6-fold.
    replicates, and the observed unstable shares and gap shrinkages sit
    inside the null bands. At this instability level selection alone
    predicts most of the erosion; the rulings are honest refusals under
-   extreme instability, and the clean demonstrations of the
-   significant-but-unsupported regime remain the two 15-point SWE-bench
-   pairs of the on_randomness study.
+   extreme instability. (Corrected 2026-12-22: this item used to point to two
+   15-point SWE-bench pairs of the on_randomness study as clean
+   demonstrations. Those pairs came from swapped harness reports in the
+   source archive and are withdrawn.)
 3. *Stable-partition accuracy exceeds unstable, as the paper's
    consistent > inconsistent* — **split**: it holds for Qwen (64.5 vs
    54.2%) and gemma (66.9 vs 51.2%), is flat for Llama (61.8 vs 62.9%),

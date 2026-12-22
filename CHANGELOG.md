@@ -4,6 +4,21 @@ All notable changes to this project. Every stanza states both versions:
 the **package** version and the **rulings spec** version (a spec MAJOR means a
 recorded meaning changed).
 
+## [Unreleased]
+
+Rulings spec 1.0.0 (unchanged) · schema report/v2. No code changes in the
+package.
+
+- **On-Randomness study corrected** (`validation/on_randomness/`). The source
+  archive stores the harness reports of two DeepSWE-Preview configurations in
+  each other's directories, and the study read them as stored. Withdrawn: the
+  15.0 pp Qwen3-32B vs DeepSWE-Preview gap with 98.7% of it on unstable items,
+  the 11.0 pp DeepSWE-Preview temperature gap, and the 20.4% of discordant
+  run-pairs with identical patches. Corrected values: 2.78 pp, 1.20 pp and
+  0.4%. The ingest now stops when a report does not grade the predictions it
+  is paired with, and the table and report are regenerated under the label
+  `onr2`. Releases 0.2.0 and 0.2.1 carry the old statements.
+
 ## [0.2.1] - 2026-08-22
 
 Package 0.2.1 · rulings spec 1.0.0 (unchanged) · schema report/v2. No code

@@ -1,7 +1,7 @@
 # limen ruling document
 
-- schema: `report/v2`, rulings version: `onr1`, spec: `1.0.0`
-- dataset digest: `sha256:230644603b121cb1a46aee79829db6f8fa17a4bc6b3bd6305690920c5f88d670`
+- schema: `report/v2`, rulings version: `onr2`, spec: `1.0.0`
+- dataset digest: `sha256:ae882a2edc1204b9e2e7563c0d7fda19cd9873c3ba53d6c65b917eef40d6cc40`
 
 This document rules on measurement stability only. It makes no statement about which model is better.
 
@@ -14,17 +14,17 @@ Single-draw leaderboards misranking at least one pair: **8/10**
 | pair | ruling | audit | delta_pool | flips | ties | MDD | effect/MDD |
 |---|---|---|---|---|---|---|---|
 | `nano-agent-Qwen_Qwen3-32B` vs `nano-agent-Qwen_Qwen3-32B-temp0` | SIGN-UNSTABLE | FALLS-INTO-NOISE | +0.0002 | 5/10 | 1/10 | 0.009941 | 0.02 |
-| `nano-agent-Qwen_Qwen3-32B` vs `nano-agent-agentica-org_DeepSWE-Preview` | SIGN-STABLE | FALLS-INTO-NOISE | -0.15 | 0/10 | 0/10 | 0.009046 | 16.58 |
+| `nano-agent-Qwen_Qwen3-32B` vs `nano-agent-agentica-org_DeepSWE-Preview` | SIGN-STABLE | FALLS-INTO-NOISE | -0.0278 | 0/10 | 0/10 | 0.011899 | 2.34 |
 | `nano-agent-Qwen_Qwen3-32B` vs `nano-agent-agentica-org_DeepSWE-Preview__temp0` | SIGN-STABLE | FALLS-INTO-NOISE | -0.0398 | 0/10 | 0/10 | 0.00867 | 4.59 |
 | `nano-agent-Qwen_Qwen3-32B` vs `nano-agent-mistral_devstral-2512` | SIGN-STABLE | SURVIVES | -0.4716 | 0/10 | 0/10 | 0.009668 | 48.78 |
 | `nano-agent-Qwen_Qwen3-32B` vs `nano-agent-mistral_devstral-2512__temp0` | SIGN-STABLE | SURVIVES | -0.4744 | 0/10 | 0/10 | 0.012901 | 36.77 |
-| `nano-agent-Qwen_Qwen3-32B-temp0` vs `nano-agent-agentica-org_DeepSWE-Preview` | SIGN-STABLE | FALLS-INTO-NOISE | -0.1502 | 0/10 | 0/10 | 0.011128 | 13.50 |
+| `nano-agent-Qwen_Qwen3-32B-temp0` vs `nano-agent-agentica-org_DeepSWE-Preview` | SIGN-STABLE | FALLS-INTO-NOISE | -0.028 | 0/10 | 0/10 | 0.013549 | 2.07 |
 | `nano-agent-Qwen_Qwen3-32B-temp0` vs `nano-agent-agentica-org_DeepSWE-Preview__temp0` | SIGN-STABLE | FALLS-INTO-NOISE | -0.04 | 0/10 | 0/10 | 0.010825 | 3.70 |
 | `nano-agent-Qwen_Qwen3-32B-temp0` vs `nano-agent-mistral_devstral-2512` | SIGN-STABLE | SURVIVES | -0.4718 | 0/10 | 0/10 | 0.01164 | 40.53 |
 | `nano-agent-Qwen_Qwen3-32B-temp0` vs `nano-agent-mistral_devstral-2512__temp0` | SIGN-STABLE | SURVIVES | -0.4746 | 0/10 | 0/10 | 0.014438 | 32.87 |
-| `nano-agent-agentica-org_DeepSWE-Preview` vs `nano-agent-agentica-org_DeepSWE-Preview__temp0` | SIGN-STABLE | FALLS-INTO-NOISE | +0.1102 | 0/10 | 0/10 | 0.010009 | 11.01 |
-| `nano-agent-agentica-org_DeepSWE-Preview` vs `nano-agent-mistral_devstral-2512` | SIGN-STABLE | SURVIVES | -0.3216 | 0/10 | 0/10 | 0.010886 | 29.54 |
-| `nano-agent-agentica-org_DeepSWE-Preview` vs `nano-agent-mistral_devstral-2512__temp0` | SIGN-STABLE | SURVIVES | -0.3244 | 0/10 | 0/10 | 0.013837 | 23.44 |
+| `nano-agent-agentica-org_DeepSWE-Preview` vs `nano-agent-agentica-org_DeepSWE-Preview__temp0` | SIGN-UNSTABLE | FALLS-INTO-NOISE | -0.012 | 2/10 | 0/10 | 0.012647 | 0.95 |
+| `nano-agent-agentica-org_DeepSWE-Preview` vs `nano-agent-mistral_devstral-2512` | SIGN-STABLE | SURVIVES | -0.4438 | 0/10 | 0/10 | 0.013351 | 33.24 |
+| `nano-agent-agentica-org_DeepSWE-Preview` vs `nano-agent-mistral_devstral-2512__temp0` | SIGN-STABLE | SURVIVES | -0.4466 | 0/10 | 0/10 | 0.015849 | 28.18 |
 | `nano-agent-agentica-org_DeepSWE-Preview__temp0` vs `nano-agent-mistral_devstral-2512` | SIGN-STABLE | SURVIVES | -0.4318 | 0/10 | 0/10 | 0.010575 | 40.83 |
 | `nano-agent-agentica-org_DeepSWE-Preview__temp0` vs `nano-agent-mistral_devstral-2512__temp0` | SIGN-STABLE | SURVIVES | -0.4346 | 0/10 | 0/10 | 0.013594 | 31.97 |
 | `nano-agent-mistral_devstral-2512` vs `nano-agent-mistral_devstral-2512__temp0` | SIGN-UNSTABLE | FALLS-INTO-NOISE | -0.0028 | 4/10 | 0/10 | 0.014251 | 0.20 |
@@ -53,21 +53,21 @@ the draw facet has fewer than 20 levels: the draw and residual components rest o
 
 | model, task | component | estimate | ci95 | raw |
 |---|---|---|---|---|
-| `nano-agent-Qwen_Qwen3-32B`, `swebench_verified` | item | 0.081605 | [0.066275, 0.096361] | 0.081605 |
-| `nano-agent-Qwen_Qwen3-32B`, `swebench_verified` | draw | 0.0 | [0.0, 0.000241] | -5.6e-05 |
-| `nano-agent-Qwen_Qwen3-32B`, `swebench_verified` | residual | 0.055589 | [0.047601, 0.063572] | 0.055589 |
-| `nano-agent-Qwen_Qwen3-32B-temp0`, `swebench_verified` | item | 0.083416 | [0.067842, 0.098956] | 0.083416 |
-| `nano-agent-Qwen_Qwen3-32B-temp0`, `swebench_verified` | draw | 3e-05 | [0.0, 0.00038] | 3e-05 |
-| `nano-agent-Qwen_Qwen3-32B-temp0`, `swebench_verified` | residual | 0.05357 | [0.045645, 0.062271] | 0.05357 |
-| `nano-agent-agentica-org_DeepSWE-Preview`, `swebench_verified` | item | 0.118176 | [0.10706, 0.128683] | 0.118176 |
-| `nano-agent-agentica-org_DeepSWE-Preview`, `swebench_verified` | draw | 0.0 | [0.0, 0.000442] | -9.1e-05 |
-| `nano-agent-agentica-org_DeepSWE-Preview`, `swebench_verified` | residual | 0.097491 | [0.08828, 0.106924] | 0.097491 |
-| `nano-agent-agentica-org_DeepSWE-Preview__temp0`, `swebench_verified` | item | 0.091138 | [0.0776, 0.10528] | 0.091138 |
-| `nano-agent-agentica-org_DeepSWE-Preview__temp0`, `swebench_verified` | draw | 0.0 | [0.0, 0.000316] | -5.1e-05 |
-| `nano-agent-agentica-org_DeepSWE-Preview__temp0`, `swebench_verified` | residual | 0.071251 | [0.062576, 0.080499] | 0.071251 |
-| `nano-agent-mistral_devstral-2512`, `swebench_verified` | item | 0.166346 | [0.154375, 0.177323] | 0.166346 |
-| `nano-agent-mistral_devstral-2512`, `swebench_verified` | draw | 0.0 | [0.0, 0.000341] | -4e-06 |
-| `nano-agent-mistral_devstral-2512`, `swebench_verified` | residual | 0.065671 | [0.057877, 0.073564] | 0.065671 |
-| `nano-agent-mistral_devstral-2512__temp0`, `swebench_verified` | item | 0.162787 | [0.150064, 0.174001] | 0.162787 |
-| `nano-agent-mistral_devstral-2512__temp0`, `swebench_verified` | draw | 0.000133 | [2.6e-05, 0.000617] | 0.000133 |
-| `nano-agent-mistral_devstral-2512__temp0`, `swebench_verified` | residual | 0.068334 | [0.059277, 0.076268] | 0.068334 |
+| `nano-agent-Qwen_Qwen3-32B`, `swebench_verified` | item | 0.081605 | [0.067009, 0.095024] | 0.081605 |
+| `nano-agent-Qwen_Qwen3-32B`, `swebench_verified` | draw | 0.0 | [0.0, 0.000223] | -5.6e-05 |
+| `nano-agent-Qwen_Qwen3-32B`, `swebench_verified` | residual | 0.055589 | [0.047595, 0.064155] | 0.055589 |
+| `nano-agent-Qwen_Qwen3-32B-temp0`, `swebench_verified` | item | 0.083416 | [0.068341, 0.098609] | 0.083416 |
+| `nano-agent-Qwen_Qwen3-32B-temp0`, `swebench_verified` | draw | 3e-05 | [0.0, 0.000357] | 3e-05 |
+| `nano-agent-Qwen_Qwen3-32B-temp0`, `swebench_verified` | residual | 0.05357 | [0.04517, 0.061901] | 0.05357 |
+| `nano-agent-agentica-org_DeepSWE-Preview`, `swebench_verified` | item | 0.091628 | [0.076653, 0.106832] | 0.091628 |
+| `nano-agent-agentica-org_DeepSWE-Preview`, `swebench_verified` | draw | 9.4e-05 | [1.4e-05, 0.00051] | 9.4e-05 |
+| `nano-agent-agentica-org_DeepSWE-Preview`, `swebench_verified` | residual | 0.063372 | [0.054852, 0.071668] | 0.063372 |
+| `nano-agent-agentica-org_DeepSWE-Preview__temp0`, `swebench_verified` | item | 0.091138 | [0.076394, 0.10399] | 0.091138 |
+| `nano-agent-agentica-org_DeepSWE-Preview__temp0`, `swebench_verified` | draw | 0.0 | [0.0, 0.000311] | -5.1e-05 |
+| `nano-agent-agentica-org_DeepSWE-Preview__temp0`, `swebench_verified` | residual | 0.071251 | [0.062331, 0.079953] | 0.071251 |
+| `nano-agent-mistral_devstral-2512`, `swebench_verified` | item | 0.166346 | [0.152924, 0.177425] | 0.166346 |
+| `nano-agent-mistral_devstral-2512`, `swebench_verified` | draw | 0.0 | [0.0, 0.000382] | -4e-06 |
+| `nano-agent-mistral_devstral-2512`, `swebench_verified` | residual | 0.065671 | [0.057334, 0.074054] | 0.065671 |
+| `nano-agent-mistral_devstral-2512__temp0`, `swebench_verified` | item | 0.162787 | [0.149934, 0.173829] | 0.162787 |
+| `nano-agent-mistral_devstral-2512__temp0`, `swebench_verified` | draw | 0.000133 | [2.9e-05, 0.000598] | 0.000133 |
+| `nano-agent-mistral_devstral-2512__temp0`, `swebench_verified` | residual | 0.068334 | [0.059869, 0.07694] | 0.068334 |

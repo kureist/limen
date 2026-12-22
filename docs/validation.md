@@ -192,37 +192,45 @@ depending on which run is selected, with standard deviations above 1.5 pp at
 temperature 0. limen's per-configuration noise floors span ranges of exactly
 2.20 to 6.00 pp, with sd reaching 1.64 pp at temperature 0. On the same data
 the instrument adds what the paper did not report: 8 of 10 single-run
-leaderboards misrank at least one pair; both same-model temperature pairs
-rule SIGN-UNSTABLE while the other 13 pairs (12 cross-model plus the
-DeepSWE temperature pair) clear their MDD 3.7x to 49x; 37.1% of cells are mixed across identical runs (against 1.65% on the
-calibration corpus); and for one configuration, 20.4% of discordant run-pairs
-had byte-identical submitted patches, which is measured harness
-nondeterminism, separated from model nondeterminism by the grader-defect
-check.
+leaderboards misrank at least one pair; all three same-model temperature pairs
+rule SIGN-UNSTABLE while the 12 cross-model pairs clear their MDD 2.1x to 49x;
+and 34.3% of cells are mixed across identical runs (against 1.65% on the
+comprehend-dev calibration split). Identical patches that graded differently
+are rare: at most 0.9% of any configuration's discordant run-pairs.
 
-The report was regenerated under 0.2.0 (schema report/v2, spec 1.0.0), and
-the new sections split the picture three ways. The three same-model
-temperature pairs rule FALLS-INTO-NOISE with 100% of each gap riding on
-unstable items, agreeing with their SIGN-UNSTABLE or near-zero-effect
-rulings from the 0.1.x layer. The eight cross-model pairs involving
-devstral rule SURVIVES, with removal margins of 24 to 82 items. The instructive case is
-the third group: Qwen3-32B vs DeepSWE-Preview clears its MDD 16-fold
-(a 15.0 pp pooled gap), yet rules FALLS-INTO-NOISE, because 98.7% of that
-gap rides on unstable items — DeepSWE's advantage is real against draw
-noise of the mean but rests almost entirely on items it solves only some
-of the time. The two limbs answer different questions and here they
-diverge; the audit does not overturn the MDD statement, and the stable-only
-view remains a view, not a correction (the threshold is crude by design,
-LMN-AUD-002). A reader who wants a gap that persists under
+(Corrected 2026-12-22: the released archive stores the harness reports of
+nano-agent DeepSWE-Preview at its default temperature and of r2e-gym
+DeepSWE-Preview at temperature 0 in each other's directories, and this study
+read them as stored. This section used to report a 15.0 pp gap between
+Qwen3-32B and DeepSWE-Preview with 98.7% of it on unstable items, an 11.0 pp
+DeepSWE-Preview temperature gap, and 20.4% of one configuration's discordant
+run-pairs as harness nondeterminism. All three came from the swapped reports
+and are withdrawn. The ingest now checks that every report grades the
+predictions it is paired with. Releases 0.2.0 and 0.2.1 carry the old
+statements.)
+
+The audit sections (schema report/v2, spec 1.0.0) split the picture three
+ways. The three same-model temperature pairs rule FALLS-INTO-NOISE with 100% of
+each gap riding on unstable items, agreeing with their SIGN-UNSTABLE rulings.
+The eight cross-model pairs involving devstral rule SURVIVES, with removal
+margins of 53 to 82 items. The third group is the four pairs of Qwen3-32B
+against DeepSWE-Preview: gaps of 2.8 to 4.0 pp clear their MDD 2.1x to 4.6x and
+still rule FALLS-INTO-NOISE, because no item that both configurations decide the
+same way in every run separates them. The selection null reaches the same ruling in at
+least 988 of 1,000 replicates on each of the four, so these rulings add no
+evidence beyond what classifying and measuring with the same runs produces. The
+audit does not overturn the MDD statement, and the stable-only view remains a
+view (the threshold is crude by design, LMN-AUD-002). A reader who wants a gap that persists under
 consistently-decided items must ask for it explicitly, and the gate flag
 `--require-gap-survives` is that question. The variance components run against the
-pre-specified readings splits by configuration: five of six put the draw
-main effect at zero (intervals containing zero, item facet 55–72%, the rest
-in the item-by-run residual), but devstral-2512 at temperature 0 shows a
-small nonzero draw component (raw 1.33e-04, interval [2.6e-05, 6.17e-04],
-0.06% of variance) — the nonzero limb of the pre-specification, small enough
-to matter to nobody's leaderboard and exactly the kind of run-indexed effect
-the drift guard exists to be pointed at. All intervals carry the
+pre-specified readings splits by configuration: four of six put the draw
+main effect at zero (intervals containing zero). devstral-2512 at temperature 0
+(raw 1.33e-04, interval [2.9e-05, 5.98e-04]) and DeepSWE-Preview at its default
+temperature (raw 9.4e-05, interval [1.4e-05, 5.10e-04]) show a small nonzero
+draw component, 0.06% of variance each: the nonzero limb of the
+pre-specification, too small to matter to a leaderboard and the kind of
+run-indexed effect the drift guard exists for. The item facet carries 56 to
+72% of the variance everywhere and the item-by-run residual the rest. All intervals carry the
 low-draw-levels warning at k=10.
 
 Full method, tables and scope caveats:
